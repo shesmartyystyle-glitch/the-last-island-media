@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>WORLD ENGINE — type the story, export the episode</title>
+<meta name="description" content="A video kit for vertical series. Pick a world, write the lines, export a 1080×1920 MP4 with voice, captions, animation and sound. Runs on your computer. One payment, no subscription." />
+<meta name="theme-color" content="#080B10" />
+<meta property="og:title" content="WORLD ENGINE — type the story, export the episode" />
+<meta property="og:description" content="Animated vertical series from text. Runs on your computer. One payment." />
+<meta property="og:image" content="/assets/media/ep01_poster.jpg" />
+<style>
+  @font-face { font-family: Inter; src: url(/assets/fonts/inter-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+  @font-face { font-family: Inter; src: url(/assets/fonts/inter-latin-500-normal.woff2) format('woff2'); font-weight: 500; font-display: swap; }
+  @font-face { font-family: Inter; src: url(/assets/fonts/inter-latin-600-normal.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+  @font-face { font-family: Inter; src: url(/assets/fonts/inter-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url(/assets/fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+  @font-face { font-family: 'JetBrains Mono'; src: url(/assets/fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2'); font-weight: 500; font-display: swap; }
+  :root {
+    --obs: #080B10; --navy: #0B1929; --teal: #123C42; --gold: #C5A46D; --gold2: #D9B878; --plat: #C5CCD3; --white: #EDF0F4;
+    --dim: rgba(197,204,211,.62); --line: rgba(197,204,211,.12); --card: rgba(11,25,41,.55);
+    --serif: 'Cormorant Garamond', Georgia, serif; --sans: Inter, system-ui, -apple-system, sans-serif; --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--obs); color: var(--white); font: 400 16px/1.6 var(--sans); }
+  a { color: inherit; }
+  .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+  .eyebrow { font: 500 11px/1 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+  h1, h2 { margin: 0; letter-spacing: -.01em; }
+  h2 { font: 700 clamp(28px, 4.2vw, 44px)/1.12 var(--sans); margin-top: 14px; }
+  h2 em, h1 em { font-style: normal; color: var(--gold); }
+  p { margin: 0; }
+  section { padding: clamp(64px, 9vw, 112px) 0; border-top: 1px solid var(--line); }
+
+  /* draft banner — removed at launch (CHECKPOINT 03) */
+  .draft { background: #2a1f0e; color: var(--gold2); text-align: center; font: 500 12px/1.4 var(--mono); padding: 8px 16px; letter-spacing: .04em; }
+
+  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); background: rgba(8,11,16,.72); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .logo i { width: 22px; height: 22px; border-radius: 6px; background: radial-gradient(circle at 50% 38%, #e14b3b 0 3px, transparent 4px), linear-gradient(160deg, var(--teal), var(--navy)); border: 1px solid rgba(197,164,109,.5); }
+  .logo b { font: 600 17px/1 var(--serif); letter-spacing: .16em; color: var(--white); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; cursor: pointer; border: 0; border-radius: 12px; font: 600 16px/1 var(--sans); padding: 17px 26px; transition: transform .15s, box-shadow .15s, background .15s; }
+  .btn.gold { background: linear-gradient(180deg, #E2C48E, var(--gold)); color: #14100a; box-shadow: 0 10px 30px -10px rgba(197,164,109,.55), inset 0 1px 0 rgba(255,255,255,.35); }
+  .btn.gold:hover { transform: translateY(-1px); box-shadow: 0 14px 34px -10px rgba(197,164,109,.7), inset 0 1px 0 rgba(255,255,255,.35); }
+  .btn.gold small { font: 500 14px var(--sans); opacity: .6; }
+  .btn.ghost { background: transparent; color: var(--white); border: 1px solid var(--line); }
+  .btn.ghost:hover { border-color: rgba(197,164,109,.5); }
+  .btn.sm { padding: 10px 16px; font-size: 14px; border-radius: 10px; }
+  .btn[aria-disabled=true] { cursor: default; }
+
+  /* hero */
+  .hero { padding: clamp(36px, 6vw, 80px) 0 clamp(56px, 8vw, 96px); border-top: 0; background: radial-gradient(80% 60% at 75% 30%, rgba(18,60,66,.55), transparent 70%), radial-gradient(60% 50% at 10% 0%, rgba(11,25,41,.9), transparent 70%); }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
+  .tagline { display: inline-flex; align-items: center; gap: 8px; font: 500 12px var(--mono); color: var(--plat); padding: 6px 12px; border: 1px solid var(--line); border-radius: 99px; background: rgba(11,25,41,.6); }
+  .tagline::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #e14b3b; box-shadow: 0 0 10px #e14b3b; animation: pulse 2.4s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: .35 } }
+  h1 { font: 700 clamp(40px, 6.6vw, 72px)/1.02 var(--sans); margin: 22px 0 22px; letter-spacing: -.025em; }
+  .lead { font-size: clamp(17px, 1.6vw, 19px); color: var(--dim); max-width: 34em; }
+  .lead b { color: var(--white); font-weight: 600; }
+  .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 22px; }
+  .ticks { display: flex; flex-wrap: wrap; gap: 8px 20px; color: var(--dim); font-size: 14px; list-style: none; padding: 0; margin: 0; }
+  .ticks li { display: flex; align-items: center; gap: 8px; }
+  .ticks li::before { content: '✓'; display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--gold); color: #14100a; font: 700 11px var(--sans); }
+
+  .phone { justify-self: center; width: min(330px, 78vw); aspect-ratio: 9 / 19.2; border-radius: 46px; padding: 12px; background: linear-gradient(155deg, #2b3440, #0c1118 40%, #1a222c); box-shadow: 0 40px 90px -30px rgba(0,0,0,.9), 0 0 0 1px rgba(197,204,211,.14), 0 0 120px -20px rgba(18,60,66,.8); position: relative; }
+  .phone video, .phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 35px; display: block; background: #000; }
+  .phone::after { content: ''; position: absolute; top: 22px; left: 50%; translate: -50% 0; width: 92px; height: 26px; border-radius: 20px; background: #000; }
+  .phone figcaption { position: absolute; left: 50%; bottom: -44px; translate: -50% 0; white-space: nowrap; font: 500 12px var(--mono); color: var(--dim); }
+
+  /* stats */
+  .stats { padding: 0; }
+  .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stat { padding: 30px 12px; text-align: center; border-left: 1px solid var(--line); }
+  .stat:first-child { border-left: 0; }
+  .stat b { display: block; font: 700 24px/1.2 var(--sans); }
+  .stat span { color: var(--dim); font-size: 13px; }
+
+  /* steps */
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px; }
+  .num { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; border: 1px solid rgba(197,164,109,.45); color: var(--gold); font: 500 13px var(--mono); margin-bottom: 18px; }
+  .card h3 { margin: 0 0 8px; font: 600 18px/1.3 var(--sans); }
+  .card p { color: var(--dim); font-size: 15px; }
+  .card code { font: 500 13px var(--mono); color: var(--gold2); background: rgba(197,164,109,.1); padding: 1px 6px; border-radius: 5px; }
+  .quote { font-style: italic; color: var(--plat) !important; }
+
+  /* try */
+  .try { background: linear-gradient(180deg, rgba(18,60,66,.25), transparent); }
+  .try .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .shot { border-radius: 18px; border: 1px solid var(--line); overflow: hidden; box-shadow: 0 30px 80px -30px rgba(0,0,0,.9); }
+  .shot img { display: block; width: 100%; }
+
+  /* series */
+  .series .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
+  .series .body p { color: var(--dim); margin-top: 18px; font-size: 17px; }
+  .series .body p b { color: var(--white); font-weight: 600; }
+  .loop { display: grid; gap: 10px; margin-top: 26px; }
+  .loop div { display: flex; gap: 14px; align-items: baseline; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(11,25,41,.4); font-size: 15px; color: var(--plat); }
+  .loop div span { font: 500 12px var(--mono); color: var(--gold); min-width: 52px; }
+  .stills { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .stills img { width: 100%; border-radius: 18px; border: 1px solid var(--line); display: block; }
+  .stills img:nth-child(2) { margin-top: 48px; }
+
+  /* lists */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 44px; }
+  ul.items { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 14px; }
+  ul.items li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; color: var(--dim); font-size: 15px; }
+  ul.items li::before { content: '—'; color: var(--gold); }
+  ul.items li b { color: var(--white); font-weight: 600; display: block; }
+
+  /* price */
+  .price { display: grid; grid-template-columns: 1.15fr .85fr; gap: 18px; margin-top: 44px; align-items: start; }
+  .buy { text-align: center; padding: 40px 32px; border-radius: 26px; border: 1px solid rgba(197,164,109,.35); background: radial-gradient(120% 80% at 50% 0%, rgba(197,164,109,.12), transparent 60%), var(--card); }
+  .buy .amount { font: 700 64px/1 var(--sans); margin: 16px 0 10px; letter-spacing: -.03em; }
+  .buy .amount sup { font-size: 28px; vertical-align: 26px; margin-left: 4px; color: var(--plat); }
+  .buy .sub { color: var(--dim); }
+  .buy .btn { margin: 26px 0 14px; width: min(360px, 100%); }
+  .buy .fine { font-size: 13px; color: var(--dim); }
+  .buy ul.items { text-align: left; margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .tiers { display: grid; gap: 12px; }
+  .tier { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: rgba(11,25,41,.35); }
+  .tier b { display: block; font: 600 15px var(--sans); }
+  .tier span { color: var(--dim); font-size: 13px; }
+  .tier em { font: 500 11px var(--mono); font-style: normal; color: var(--plat); border: 1px solid var(--line); border-radius: 99px; padding: 4px 10px; white-space: nowrap; }
+
+  /* faq */
+  .faq { max-width: 780px; margin-top: 36px; }
+  details { border-bottom: 1px solid var(--line); }
+  summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; font: 600 17px var(--sans); }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; color: var(--gold); font: 400 24px/1 var(--sans); transition: rotate .2s; }
+  details[open] summary::after { rotate: 45deg; }
+  details p { color: var(--dim); padding: 0 0 22px; max-width: 64ch; }
+
+  footer { padding: 40px 0 60px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+  .sticky-buy { display: none; }
+  @media (max-width: 860px) {
+    .hero .wrap, .try .wrap, .series .wrap, .price, .two { grid-template-columns: 1fr; }
+    .phone { margin-top: 8px; margin-bottom: 40px; }
+    .grid3 { grid-template-columns: 1fr; }
+    .stats .wrap { grid-template-columns: 1fr 1fr; }
+    .stat:nth-child(3) { border-left: 0; }
+    .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .ctas .btn { flex: 1 1 100%; }
+    nav .btn small { display: none; }
+    .sticky-buy { display: block; position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 20; transition: opacity .2s, translate .2s; }
+    .sticky-buy .btn { width: 100%; }
+    .sticky-buy.hide { opacity: 0; translate: 0 20px; pointer-events: none; }
+    footer { padding-bottom: 110px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .tagline::before { animation: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="draft" id="draft">PREVIEW — not public. Sales are off until the owner approves (CHECKPOINT 03).</div>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><i></i><b>WORLD ENGINE</b></a>
+    <a class="btn gold sm buy-link" href="#buy">Get the kit <small>€19.99</small></a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tagline">Vertical series · made on your computer</span>
+      <h1>Type the story.<br><em>Export the episode.</em></h1>
+      <p class="lead">Pick a world, write what happens, and WORLD ENGINE builds the rest: the narrator, word-by-word captions, the animation, the sound, and a vertical MP4 ready to post. <b>No stock footage. No subscription. Your files stay with you.</b></p>
+      <div class="ctas">
+        <a class="btn gold buy-link" href="#buy">Get the kit <small>€19.99</small></a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <ul class="ticks"><li>One payment, yours to keep</li><li>No subscription</li><li>Instant download</li></ul>
+    </div>
+    <figure class="phone" style="margin:0">
+      <video src="/assets/media/ep01_loop.mp4" poster="/assets/media/ep01_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="THE LAST ISLAND, episode 1, made with WORLD ENGINE"></video>
+      <figcaption>THE LAST ISLAND · EP.01 — made with this kit</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="stat"><b>1080×1920</b><span>30 fps, ready for Reels &amp; Shorts</span></div>
+    <div class="stat"><b>~3 min</b><span>to export a 30-second episode</span></div>
+    <div class="stat"><b>0</b><span>subscriptions or credits</span></div>
+    <div class="stat"><b>100%</b><span>procedural sound — no licensed music</span></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <span class="eyebrow">How it works</span>
+    <h2>Three steps. <em>The first one is just setup.</em></h2>
+    <div class="grid3">
+      <div class="card"><div class="num">01</div><h3>Open the studio</h3><p>Unzip the kit and run one command. The studio opens in your browser — it runs on your own machine, nothing is uploaded.</p></div>
+      <div class="card"><div class="num">02</div><h3>Write the episode</h3><p>Type one sentence to your AI assistant and it writes the script for you to approve — or change the lines yourself in the Studio. The preview updates with sound as you type.</p><p class="quote" style="margin-top:10px">“So who just turned on the lighthouse?”</p></div>
+      <div class="card"><div class="num">03</div><h3>Export &amp; post</h3><p>Press <code>Export MP4</code>. You get a vertical video with voice, captions, animation and mixed sound at streaming loudness. You post it yourself.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="try">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">See it before you buy</span>
+      <h2>The studio, <em>live in your browser.</em></h2>
+      <p class="lead" style="margin-top:18px">Open the demo, edit the first episode of THE LAST ISLAND and press play. The demo export carries a watermark; the kit exports clean files you own.</p>
+      <div class="ctas"><a class="btn ghost" href="/app/engine/studio.html?demo=1">Open the studio demo →</a></div>
+    </div>
+    <div class="shot"><img src="/assets/media/studio_ui.jpg" alt="WORLD ENGINE STUDIO: text fields on the left, a vertical preview on the right" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="series">
+  <div class="wrap">
+    <div class="stills">
+      <img src="/assets/media/ep01_lighthouse.jpg" alt="The lighthouse ignites by itself" loading="lazy">
+      <img src="/assets/media/ep01_poster.jpg" alt="Plot 0001 lights up" loading="lazy">
+    </div>
+    <div class="body">
+      <span class="eyebrow">Why a series</span>
+      <h2>One video gets watched.<br><em>A series gets waited for.</em></h2>
+      <p>Each episode ends on an open question. Viewers answer in the comments, and the next episode opens with what they chose. <b>That loop is built into the engine</b> — the vote card, the counter, the cliffhanger, the seamless loop back to frame one.</p>
+      <div class="loop">
+        <div><span>0–2 s</span>A striking image and one clear question</div>
+        <div><span>mid</span>A real twist — something changes on screen</div>
+        <div><span>end</span>A vote: viewers decide what opens next</div>
+      </div>
+      <p>The kit includes the playbook we use for our own series: hooks, pacing, vote mechanics, and a 30-day posting plan.</p>
+    </div>
+  </div>
+</section>
+
+<section id="need">
+  <div class="wrap">
+    <span class="eyebrow">What you get · what you need</span>
+    <h2>A folder on your computer. <em>Three free tools.</em></h2>
+    <div class="two">
+      <div class="card">
+        <h3>In the kit</h3>
+        <ul class="items">
+          <li><span><b>WORLD ENGINE STUDIO</b>Edit text, counter, labels and vote; preview; export MP4.</span></li>
+          <li><span><b>The engine</b>Animation, captions, procedural sound and render — scriptable from the command line.</span></li>
+          <li><span><b>World: THE LAST ISLAND</b>Ocean, storm, lighthouse, the signal, the first house — with ready episode projects.</span></li>
+          <li><span><b>Offline narrator</b>An open-source voice model (Apache-2.0) that runs on your machine.</span></li>
+          <li><span><b>Series playbook</b>Scripts for EP.02–05, hook rules, posting plan — and an honest breakdown of our pilot with its real numbers.</span></li>
+          <li><span><b>One-sentence mode</b>Instructions and commands for Claude Code and Codex: <code>/setup</code> once, then <code>/video your idea</code>. Narrator in English, Italian, Spanish, French or Portuguese.</span></li>
+          <li><span><b>Setup guide</b>Step by step, macOS first.</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>On your side</h3>
+        <ul class="items">
+          <li><span><b>A Mac or Linux computer</b>Any recent machine, no dedicated GPU needed. Windows support is being tested.</span></li>
+          <li><span><b>Node.js 20+ and FFmpeg</b>Free. The setup guide installs them with one command each.</span></li>
+          <li><span><b>Python 3</b>Only for the offline narrator. About 350 MB for the voice model.</span></li>
+          <li><span><b>Optional: Claude Code or Codex</b>Type one sentence — it writes the script, shows it to you, records the voice and renders the episode.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="buy">
+  <div class="wrap">
+    <span class="eyebrow">Get it</span>
+    <h2>One payment. <em>Yours for good.</em></h2>
+    <div class="price">
+      <div class="buy">
+        <span class="eyebrow">Starter kit</span>
+        <div class="amount">19.99<sup>€</sup></div>
+        <p class="sub">One ZIP. One payment. No subscription.</p>
+        <a class="btn gold buy-link" href="#buy" id="buy-main">Download WORLD ENGINE <small>€19.99</small></a>
+        <p class="fine">Payment, VAT and invoice handled by Gumroad. Instant download.</p>
+        <ul class="items">
+          <li>The studio and the engine</li>
+          <li>World THE LAST ISLAND with ready episode projects</li>
+          <li>Offline narrator voice</li>
+          <li>Series playbook and 30-day plan</li>
+          <li>Setup guide, step by step</li>
+        </ul>
+      </div>
+      <div class="tiers">
+        <div class="tier"><div><b>Creator Pro</b><span>More worlds and episode templates</span></div><em>€39.99 · soon</em></div>
+        <div class="tier"><div><b>Studio</b><span>For teams and client work</span></div><em>€79.99 · soon</em></div>
+        <div class="tier"><div><b>Custom world</b><span>Your setting, built for your series</span></div><em>from €149.99</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow">Straight answers</span>
+    <h2>Questions you'd ask</h2>
+    <div class="faq">
+      <details><summary>Does it post for me?</summary><p>No. It makes the MP4 file. You post it yourself, so nothing in the kit touches your accounts.</p></details>
+      <details><summary>Is it stock footage with a voice on top?</summary><p>No. Every frame is drawn by the engine from code, and every sound is synthesised. That's why there's no stock or music licence to worry about.</p></details>
+      <details><summary>Do I need to know how to code?</summary><p>No. You copy a few commands from the setup guide once. After that you work in the studio: type, preview, export.</p></details>
+      <details><summary>Will my videos look the same as yours?</summary><p>They use the same world and style, with your words, your story and your numbers. More worlds come with the bigger packages.</p></details>
+      <details><summary>Can I use the videos commercially?</summary><p>Yes, the videos you export are yours to publish and monetise. You can't resell or share the kit itself.</p></details>
+      <details><summary>Is the counter on screen real?</summary><p>It shows whatever number you enter. Our rule, and our advice: only show real numbers, and never present a story counter as real followers.</p></details>
+      <details><summary>Refunds?</summary><p>Refund terms are shown on the Gumroad checkout before you pay.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>WORLD ENGINE — made by the team behind THE LAST ISLAND · <a href="https://www.instagram.com/the.last.island.tv/" rel="noopener">@the.last.island.tv</a></span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+<div class="sticky-buy" id="sticky"><a class="btn gold buy-link" href="#buy">Get the kit <small>€19.99</small></a></div>
+
+<script>
+  // Sales switch. Stays empty until the owner approves the product (CHECKPOINT 02) and the site (CHECKPOINT 03).
+  // Then set it to the real Gumroad product URL. Never put a placeholder or fake payment link here.
+  const GUMROAD_URL = '';
+  if (GUMROAD_URL) {
+    // every buy button opens Gumroad's checkout over this page (gumroad.js), falling back to a normal link
+    document.querySelectorAll('.buy-link').forEach((a) => { a.href = GUMROAD_URL; });
+    const g = document.createElement('script'); g.src = 'https://gumroad.com/js/gumroad.js'; document.body.appendChild(g);
+    document.getElementById('draft').remove();
+  } else {
+    const main = document.getElementById('buy-main');
+    main.setAttribute('aria-disabled', 'true');
+    main.innerHTML = 'Sales open soon';
+    main.addEventListener('click', (e) => e.preventDefault());
+  }
+  // hide the mobile sticky button when the buy card is on screen
+  const sticky = document.getElementById('sticky');
+  const seen = new Set();
+  new IntersectionObserver((es) => { es.forEach((e) => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); sticky.classList.toggle('hide', seen.size > 0); }, { threshold: 0.25 })
+    .observe(document.getElementById('buy'));
+  new IntersectionObserver((es) => { es.forEach((e) => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); sticky.classList.toggle('hide', seen.size > 0); }, { threshold: 0.25 })
+    .observe(document.querySelector('.hero .ctas'));
+</script>
+</body>
+</html>
