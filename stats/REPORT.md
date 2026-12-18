@@ -1,5 +1,9 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-18 18:38 UTC (schedule now every 3 h)
+- Windsor still on the ~14:40 UTC snapshot: 1,370 views, 76 likes, 24 comments, 25 followers, SIGNAL 1 · LIGHTHOUSE 0. No new comments visible.
+- Tip: Story poll sticker SIGNAL / LIGHTHOUSE before the vote closes (~12:00 UTC tomorrow).
+
 ## 2026-12-18 17:38 UTC
 - Windsor still serves the ~14:40 UTC snapshot (comments cache ~4 h, stats ~3 h). Free plan does not refresh on request, so hourly numbers and new comments lag by hours. No new CSV row.
 - Last real numbers (~14:40): 1,370 views, reach 1,148, 76 likes, 24 comments, 4 saves, 0 shares, avg watch 13.2 s, skip 28.9%, 25 followers. Votes SIGNAL 1 · LIGHTHOUSE 0.
