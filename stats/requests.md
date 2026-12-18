@@ -1,0 +1,3 @@
+- 2026-12-18 annasophiacuevas_dabest — house on the right side, near the woods
+- 2026-12-18 blackfish719 — "15, the fisher" (a fisher role on the island)
+- 2026-12-18 fritopieeee — wants the view from the lighthouse (interest in LIGHTHOUSE, not counted as a vote)
