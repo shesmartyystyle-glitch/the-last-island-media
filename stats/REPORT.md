@@ -1,5 +1,11 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-18 15:38 UTC
+- EP.01: 1,370 views (+27 in ~1 h), reach 1,148, 76 likes, 24 comments, 4 saves, 0 shares, avg watch 13.2 s, skip 28.9%. Followers 25 (no change).
+- Votes: SIGNAL 1 · LIGHTHOUSE 0. No new viewer comments this hour.
+- Growth has flattened: the first-day push is over.
+- Tips: (1) post the "How this episode was made" reel to give the account a second entry point; (2) reply to the 1–2 most liked comments with a question to restart the thread; (3) a Story with a SIGNAL/LIGHTHOUSE poll sticker gets more votes than comments do.
+
 ## 2026-12-18 14:38 UTC — EP.01, Instagram, ~2,7 ч после публикации
 - 1 343 просмотра (+803 с 13:31), охват 1 078, 76 лайков, 23 комментария (с ответами), 4 сохранения, 0 репостов. Подписчиков: 25 (+17).
 - Средний просмотр 12,9 с из 30 (43%); пропуск за первые 3 с вырос до 27% (было 18%) — ролик уходит к более холодной аудитории.
