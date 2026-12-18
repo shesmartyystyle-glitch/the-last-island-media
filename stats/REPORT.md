@@ -1,5 +1,10 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-18 16:38 UTC
+- Windsor returned cached data (stats ~1 h old, comments ~2 h old; the free plan can't force a refresh). Numbers are the same as 15:38, so no new CSV row was added.
+- No new viewer comments. Votes: SIGNAL 1 · LIGHTHOUSE 0.
+- Tip: the vote closes ~12:00 UTC tomorrow with one vote; a Story poll sticker (SIGNAL / LIGHTHOUSE) is the fastest way to get more real votes before then.
+
 ## 2026-12-18 15:38 UTC
 - EP.01: 1,370 views (+27 in ~1 h), reach 1,148, 76 likes, 24 comments, 4 saves, 0 shares, avg watch 13.2 s, skip 28.9%. Followers 25 (no change).
 - Votes: SIGNAL 1 · LIGHTHOUSE 0. No new viewer comments this hour.
