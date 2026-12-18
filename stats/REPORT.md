@@ -1,5 +1,10 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-18 17:38 UTC
+- Windsor still serves the ~14:40 UTC snapshot (comments cache ~4 h, stats ~3 h). Free plan does not refresh on request, so hourly numbers and new comments lag by hours. No new CSV row.
+- Last real numbers (~14:40): 1,370 views, reach 1,148, 76 likes, 24 comments, 4 saves, 0 shares, avg watch 13.2 s, skip 28.9%, 25 followers. Votes SIGNAL 1 · LIGHTHOUSE 0.
+- Tip: check Instagram app Insights directly for live numbers; plan EP.02 around the house requests from comments.
+
 ## 2026-12-18 16:38 UTC
 - Windsor returned cached data (stats ~1 h old, comments ~2 h old; the free plan can't force a refresh). Numbers are the same as 15:38, so no new CSV row was added.
 - No new viewer comments. Votes: SIGNAL 1 · LIGHTHOUSE 0.
