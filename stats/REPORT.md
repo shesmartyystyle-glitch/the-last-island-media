@@ -1,5 +1,9 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-19 09:40 UTC
+- Same snapshot (stats cache ~6 h): EP.01 1,406 views · 78 likes · 25 comments · 27 followers · SIGNAL 1. The 25th comment was our own reply, not a missed viewer.
+Tip: EP.02 goes out tonight 19:00 CET — the first hour of replies matters most; answer fast.
+
 ## 2026-12-19 06:40 UTC
 - No change vs 03:40: Windsor served the same snapshot (stats cache ~3 h, comments ~15 h). EP.01 1,406 views · 78 likes · 25 comments · 27 followers · SIGNAL 1.
 Tip: the Windsor plan refreshes slowly; for the EP.02 decision tonight, also check the live count in the Instagram app.
