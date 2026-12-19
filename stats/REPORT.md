@@ -1,5 +1,9 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-19 06:40 UTC
+- No change vs 03:40: Windsor served the same snapshot (stats cache ~3 h, comments ~15 h). EP.01 1,406 views · 78 likes · 25 comments · 27 followers · SIGNAL 1.
+Tip: the Windsor plan refreshes slowly; for the EP.02 decision tonight, also check the live count in the Instagram app.
+
 ## 2026-12-19 03:40 UTC
 - EP.01: 1,406 views (+7 since 00:40), reach 1,175, 78 likes, 25 comments (+1, not yet visible in the comment feed), 4 saves, 0 shares, avg watch 13.2 s. Skip rate not pulled this run.
 - Followers: 27 (no change). Votes: SIGNAL 1 · LIGHTHOUSE 0.
