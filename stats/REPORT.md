@@ -1,5 +1,10 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-19 12:40 UTC
+- Fresh stats: EP.01 1,422 views (+16), reach 1,187, 78 likes, 25 comments, avg watch 13.1 s. Followers 28 (+1). SIGNAL 1.
+- EP.02 tonight will show 26 homes + "+2 BUILDING NEXT" if the count stays at 28.
+Tip: a story tonight with "EP.02 is out — your home is on the plateau" sends followers to the new reel.
+
 ## 2026-12-19 09:40 UTC
 - Same snapshot (stats cache ~6 h): EP.01 1,406 views · 78 likes · 25 comments · 27 followers · SIGNAL 1. The 25th comment was our own reply, not a missed viewer.
 Tip: EP.02 goes out tonight 19:00 CET — the first hour of replies matters most; answer fast.
