@@ -1,5 +1,10 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-19 00:40 UTC (21:37 and 00:37 runs combined)
+- EP.01: 1,399 views (+29 since the last fresh numbers), reach 1,172, 78 likes (+2), 24 comments, 4 saves, 0 shares, avg watch 13.1 s, skip 29.4%. **Followers 27 (+2).**
+- Votes: SIGNAL 1 · LIGHTHOUSE 0. One new reply from a viewer (flashlight joke) — answered. Comments cache ~9 h old.
+- Tip: EP.02 shows one home per follower; with 27 followers it still fits the plateau (limit 26 + 1 needs a check before the final render).
+
 ## 2026-12-18 18:38 UTC (schedule now every 3 h)
 - Windsor still on the ~14:40 UTC snapshot: 1,370 views, 76 likes, 24 comments, 25 followers, SIGNAL 1 · LIGHTHOUSE 0. No new comments visible.
 - Tip: Story poll sticker SIGNAL / LIGHTHOUSE before the vote closes (~12:00 UTC tomorrow).
