@@ -1,5 +1,13 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-19 03:40 UTC
+- EP.01: 1,406 views (+7 since 00:40), reach 1,175, 78 likes, 25 comments (+1, not yet visible in the comment feed), 4 saves, 0 shares, avg watch 13.2 s. Skip rate not pulled this run.
+- Followers: 27 (no change). Votes: SIGNAL 1 · LIGHTHOUSE 0.
+- Growth has nearly stopped overnight (+7 views in 3 h): the reel is past its first push.
+Tips:
+1. EP.02 is the next lift — post it in a European evening slot (18:00–21:00 CET) once approved.
+2. Reply to the new comment as soon as it appears; early replies keep the thread alive.
+
 ## 2026-12-19 00:40 UTC (21:37 and 00:37 runs combined)
 - EP.01: 1,399 views (+29 since the last fresh numbers), reach 1,172, 78 likes (+2), 24 comments, 4 saves, 0 shares, avg watch 13.1 s, skip 29.4%. **Followers 27 (+2).**
 - Votes: SIGNAL 1 · LIGHTHOUSE 0. One new reply from a viewer (flashlight joke) — answered. Comments cache ~9 h old.
