@@ -1,5 +1,11 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-19 16:57 UTC — EP.02 PUBLISHED
+- Reel https://www.instagram.com/reel/DhIzmxFA1Ef/ (media 18113735003204354), 27 s, file ep02/EP02_THE_RIDGE_ANSWERED.mp4.
+- Built from real data: 28 followers (26 homes drawn + "+2 BUILDING NEXT"), vote SIGNAL 1–0, requests boat/church/mansion/woods house on the map.
+- Vote comment posted: BOAT or CHURCH, closes 2026-12-20 16:57 UTC. Owner to pin it in the app.
+Tips: pin the vote comment; share the reel to Stories tonight; reply fast in the first hour.
+
 ## 2026-12-19 12:40 UTC
 - Fresh stats: EP.01 1,422 views (+16), reach 1,187, 78 likes, 25 comments, avg watch 13.1 s. Followers 28 (+1). SIGNAL 1.
 - EP.02 tonight will show 26 homes + "+2 BUILDING NEXT" if the count stays at 28.
