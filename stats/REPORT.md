@@ -1,5 +1,12 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-20 10:05 UTC
+- **Followers 36 (+8 since EP.02).** EP.02: 925 views, reach 730, 28 likes, 10 comments, 2 shares, avg watch 10.4 s. EP.01: 1,448 views, 29 comments.
+- Jobs taken: priest (robbedeknop, accepted), teacher (karen.scoliers), fisher (blackfish719). New requests: pond, cabin with supplies, underground home.
+- Returning commenters on both episodes: robbedeknop, annasophiacuevas_dabest, hamburber_explosion, lowry_pattersonmusic.
+- BOAT/CHURCH: 0 votes so far (closes 16:57 UTC today) — people answer with jobs and wishes instead of the vote.
+Tips: 1) EP.03 should open with the jobs and the returning names (with consent) — that is what people engage with. 2) 36 > 26 homes: the woods-edge district is due. 3) A story today: "the island has a priest and a teacher now".
+
 ## 2026-12-19 16:57 UTC — EP.02 PUBLISHED
 - Reel https://www.instagram.com/reel/DhIzmxFA1Ef/ (media 18113735003204354), 27 s, file ep02/EP02_THE_RIDGE_ANSWERED.mp4.
 - Built from real data: 28 followers (26 homes drawn + "+2 BUILDING NEXT"), vote SIGNAL 1–0, requests boat/church/mansion/woods house on the map.
