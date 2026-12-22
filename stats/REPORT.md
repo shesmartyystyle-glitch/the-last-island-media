@@ -1,5 +1,13 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-22 10:10 UTC (16 late routine runs merged into one)
+- **Followers 38 (+2 in 2 days; +10 since EP.02).** EP.02: 1,361 views (+436), reach 1,085, 42 likes, 23 comments, 2 saves, 2 shares, avg watch 11.0 s of 27 s (~41%). EP.01: 1,459 views (+11, flat), 79 likes, 29 comments, avg 13.2 s.
+- New posts by the owner: photo DhKyJ0_DprC (20 Dec, "you're a citizen", 39 views, 3 likes); Reel DhPfwREAYj0 (22 Dec, original sound, 112 views so far). The account publicly promised "next episode on Thursday" (24 Dec).
+- **BOAT/CHURCH vote (closed 20 Dec 16:56 UTC): BOAT 1 (_lewisflower), CHURCH 1 (yoshi_fl78, as a reply). Visible tie.**
+- robbedeknop said YES to his name on the map (priest). New requests: underground next to lowry (fallen290412), a house in the rocks under the lighthouse (miguelms.1999). One abusive reply ("kys") hidden, not deleted.
+- Returning commenters (EP.01 + EP.02): robbedeknop, annasophiacuevas_dabest, hamburber_explosion, lowry_pattersonmusic.
+- Tips: (1) keep Thursday: the promise is public now; (2) EP.03 must show the people who spoke (priest, teacher, fisher, pond); that is what turns viewers into returning commenters; (3) only 2 people voted out of ~1,000 reach, so make the next question easier (one word, asked once, in the caption and on the end card).
+
 ## 2026-12-20 10:05 UTC
 - **Followers 36 (+8 since EP.02).** EP.02: 925 views, reach 730, 28 likes, 10 comments, 2 shares, avg watch 10.4 s. EP.01: 1,448 views, 29 comments.
 - Jobs taken: priest (robbedeknop, accepted), teacher (karen.scoliers), fisher (blackfish719). New requests: pond, cabin with supplies, underground home.
