@@ -1,5 +1,10 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-22 10:45 UTC (routine)
+- Followers 38. EP.01 1,460 views · EP.02 1,362 · owner reel 145 · EP.03 8 (fresh, 20 min) · HOW TO PLAY 3.
+- Comments cache 38 min old: no new viewer comments without a reply. Tie-break BOAT/CHURCH: 0–0 so far (closes 2026-12-23 10:25 UTC).
+- Tip: first EP.03 hours decide reach — owner can share EP.03 to Stories with a poll BOAT/CHURCH (counts only via comments).
+
 ## 2026-12-22 10:10 UTC (16 late routine runs merged into one)
 - **Followers 38 (+2 in 2 days; +10 since EP.02).** EP.02: 1,361 views (+436), reach 1,085, 42 likes, 23 comments, 2 saves, 2 shares, avg watch 11.0 s of 27 s (~41%). EP.01: 1,459 views (+11, flat), 79 likes, 29 comments, avg 13.2 s.
 - New posts by the owner: photo DhKyJ0_DprC (20 Dec, "you're a citizen", 39 views, 3 likes); Reel DhPfwREAYj0 (22 Dec, original sound, 112 views so far). A reply promising "next episode on Thursday" was later deleted by the owner (22 Dec); Thursday is a working target, not a public promise.
