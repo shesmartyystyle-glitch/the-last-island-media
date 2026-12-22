@@ -12,8 +12,8 @@
 ## 2026-12-22 15:40 UTC (from owner's screen recording)
 | username | job | source | name consent |
 |---|---|---|---|
-| niels_de_knop | GOLDSMITH | EP.03 comment | asked |
-| dark_wolfy36 | HEALER (= doctor) | EP.03 comment | asked |
+| niels_de_knop | GOLDSMITH | EP.03 comment | YES (22 Dec 16:20) |
+| dark_wolfy36 | HEALER (= doctor) | EP.03 comment | YES (22 Dec 15:46) |
 | lina_elmxx | DOCTOR | EP.03 comment | asked |
 | francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | asked |
 | _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |

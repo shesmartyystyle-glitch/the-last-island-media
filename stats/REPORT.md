@@ -1,3 +1,8 @@
+## 2026-12-22 16:45 UTC (hourly)
+- Followers 48 (no change). 2 new replies answered in thread: dark_wolfy36 (name YES + asks for a small tower → Interiors list), niels_de_knop (name YES, goldsmith). lowry_pattersonmusic "haha" seen.
+- Map: GOLDSMITH and HEALER now show names (consent given). Vote unchanged: CHURCH 5 / BOAT 0, closes 23 Dec 10:25 UTC.
+- Tip: two people said yes to names today — a short story "names on the map" could show them once more say yes.
+
 # Отчёт (обновляется автоматически)
 
 ## 2026-12-22 15:46 UTC — direct Instagram API live

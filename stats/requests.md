@@ -17,3 +17,8 @@
 
 - del.un08 — the first council chamber (owner reel, 22 Dec)
 - 2026-12-22 lowry_pattersonmusic asked again on EP.03 "Can I live underground" (already first on the underground list)
+
+## Interiors
+| username | home | their words | date |
+|---|---|---|---|
+| dark_wolfy36 (healer) | — (not a citizen yet) | "could I have a small tower? You know, it helps." | 2026-12-22 |
