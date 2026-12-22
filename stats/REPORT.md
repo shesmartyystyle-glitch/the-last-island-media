@@ -1,5 +1,12 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-22 13:45 UTC (routine)
+- **Followers 46 (+8 since 10:45 — EP.03 effect).** EP.03: reach 782, 20 likes, 16 comments, 2 saves, 1 share, avg watch 11.6 s. EP.01 reach 1,220 · EP.02 1,090 · owner reel 134 · HOW TO PLAY 7. (Views field empty in Windsor today; reach used.)
+- Comments cache is 3 h 31 min old: no comments after 10:00 UTC visible yet, so no new replies sent (the 5 known ones were answered at 12:55 by @mention). Owner: if you see unanswered comments in the app, send a screenshot or reply by hand.
+- Tie-break BOAT/CHURCH so far: CHURCH 1 (disappointingdan12, owner screenshot), BOAT 0. Closes 23 Dec 10:25 UTC.
+- **HARBOUR opens at 50 followers — 4 to go.** Map data updated (population 46).
+- Tips: (1) a Story "4 more citizens and the harbour opens" with the map still — honest, concrete, real number; (2) remind the BOAT/CHURCH vote once in Stories before it closes tomorrow; (3) EP.04 can open on the harbour if 50 is reached.
+
 ## 2026-12-22 10:45 UTC (routine)
 - Followers 38. EP.01 1,460 views · EP.02 1,362 · owner reel 145 · EP.03 8 (fresh, 20 min) · HOW TO PLAY 3.
 - Comments cache 38 min old: no new viewer comments without a reply. Tie-break BOAT/CHURCH: 0–0 so far (closes 2026-12-23 10:25 UTC).
