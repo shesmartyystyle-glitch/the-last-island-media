@@ -6,7 +6,7 @@
 | robbedeknop | priest (accepted: "big responsibility but I'll take it!") | EP.02 | YES (20 Dec 12:09 "that would be lovely!") |
 | karen.scoliers | teacher | EP.02 "ill be the teacher" | asked 20 Dec, waiting |
 
-- _zachhallam_ — LIGHTHOUSE KEEPER (EP.03, 22 Dec, «Can I be the lighthouse keeper, please?») — name consent: asked
+- _zachhallam_ — LIGHTHOUSE KEEPER (EP.03, 22 Dec, «Can I be the lighthouse keeper, please?») — name consent: YES (22 Dec 20:42 «Yes please»)
 - del.un08 — council chamber builder? (owner reel, 22 Dec) — asked if they want it as a job
 
 ## 2026-12-22 15:40 UTC (from owner's screen recording)
@@ -15,7 +15,7 @@
 | niels_de_knop | GOLDSMITH | EP.03 comment | YES (22 Dec 16:20) |
 | dark_wolfy36 | HEALER (= doctor), "secretly a necromancer" | EP.03 comment | YES (22 Dec 15:46) |
 | lina_elmxx | DOCTOR | EP.03 comment | YES (22 Dec 18:53) |
-| francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | asked |
+| francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | YES (22 Dec 20:43 «HELL YEAH») |
 | _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |
 | roos_dc | WITCH | EP.03 comment | — |
 | matthew.roth_ | FISHER (JOIN) | EP.03 | not asked |

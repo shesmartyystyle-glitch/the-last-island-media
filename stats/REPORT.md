@@ -1,3 +1,8 @@
+## 2026-12-22 22:16 UTC
+- Followers 51 (+1). 2 replies: _zachhallam_ and francesco_analfino said YES to their names on the map (lighthouse keepers) — added to state.json jobs.
+- Vote unchanged: CHURCH 5 / BOAT 0 (closes 23 Dec 10:25 UTC).
+- Tip: the lighthouse keepers are hyped — a lighthouse moment in the next reel would land with them.
+
 ## 2026-12-22 20:40 UTC
 - Followers 50 (no change). 1 reply: dark_wolfy36 ("secretly a necromancer" — noted for their tower room).
 - Vote unchanged: CHURCH 5 / BOAT 0.
