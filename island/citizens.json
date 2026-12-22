@@ -30,5 +30,23 @@
   "job": "CITIZEN",
   "home": 5,
   "since": "2026-12-18"
+ },
+ {
+  "id": "TLI-0006",
+  "h": "1509f770df8ba509fb544ce15c26d8683cbd1d772b820aee4b3647f98d2b8aae",
+  "name": null,
+  "job": "FISHER",
+  "home": 6,
+  "since": "2026-12-22",
+  "near": []
+ },
+ {
+  "id": "TLI-0007",
+  "h": "714e764d2b535167089c3616ae96dde1f9c3e64121ddde2d99e9885446ad9604",
+  "name": null,
+  "job": "OCCULTIST RESEARCHER",
+  "home": 7,
+  "since": "2026-12-22",
+  "near": []
  }
 ]

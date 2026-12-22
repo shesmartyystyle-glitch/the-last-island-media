@@ -1,5 +1,12 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-22 15:46 UTC — direct Instagram API live
+- Meta app "TLI Comments" (unified login, system-user key in the environment, never in files). Reads comments with no delay; followers 48.
+- Owner request: our 13 top-level @mention comments deleted, every viewer re-answered in their own thread with a different text (19 replies).
+- New citizens: TLI-0006 matthew.roth_ (fisher), TLI-0007 _jackmeds_ (occultist researcher). New jobs: roos_dc witch, dylanbeal072 church.
+- Vote BOAT/CHURCH: CHURCH 5 (disappointingdan12, roos_dc, lina_elmxx, dylanbeal072, niels_de_knop), BOAT 0. Closes 23 Dec 10:25 UTC.
+- Tip: EP.04 can open on the new crew: a doctor, a healer, a witch, a goldsmith, two keepers.
+
 ## 2026-12-22 15:40 UTC (hourly check)
 - Windsor cache 5.5 h old (19,853 s): no new comments visible; all visible ones already answered. The 8 comments from the owner's recording were answered at 15:40 UTC (see pending_replies.md).
 - Direct Instagram API setup in progress (Meta app "TLI Comments", unified login, system-user token) — will replace Windsor for reading comments.

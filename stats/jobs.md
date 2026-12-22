@@ -17,3 +17,7 @@
 | lina_elmxx | DOCTOR | EP.03 comment | asked |
 | francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | asked |
 | _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |
+| roos_dc | WITCH | EP.03 comment | — |
+| matthew.roth_ | FISHER (JOIN) | EP.03 | not asked |
+| dylanbeal072 | CHURCH (asked what role) | EP.03 | — |
+| del.un08 | COUNCILLOR? (asked) | reel 18022576787952884 | — |

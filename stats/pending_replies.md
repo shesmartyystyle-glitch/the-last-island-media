@@ -10,3 +10,5 @@ When these comments appear in the data, do NOT reply under them again — they a
 22 Dec 15:40 UTC: answered from the owner's screen recording (cache 5 h old). When these appear in Windsor data, do NOT reply again:
 - EP.03: robbedeknop (church prayer + Welcome @roos_dc), niels_de_knop (goldsmith), dark_wolfy36 (healer), lina_elmxx (doctor), lowry_pattersonmusic (Can I live underground), francesco_analfino (keepers with zach), _jackmeds_ (occultist researcher)
 - EP.02: roos_dc "Church" (counted as tie-break vote)
+
+22 Dec 15:46 UTC: all comments now answered IN THREAD via direct API (see replies.log). Pending list cleared; the hourly routine reads the API directly now.
