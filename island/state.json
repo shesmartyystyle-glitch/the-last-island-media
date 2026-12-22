@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:45:00Z",
+  "updated": "2026-12-22T15:45:00Z",
   "population": 46,
   "capacity": 100000,
   "vote": {
@@ -32,7 +32,8 @@
     },
     {
       "job": "DOCTOR",
-      "open": true
+      "name": null,
+      "home": null
     },
     {
       "job": "BUILDER",
@@ -41,6 +42,16 @@
     {
       "job": "EXPLORER",
       "open": true
+    },
+    {
+      "job": "GOLDSMITH",
+      "name": null,
+      "home": null
+    },
+    {
+      "job": "OCCULTIST RESEARCHER",
+      "name": null,
+      "home": null
     }
   ],
   "note": "Names appear only with the citizen's consent. Every number here is real (followers on @the.last.island.tv).",

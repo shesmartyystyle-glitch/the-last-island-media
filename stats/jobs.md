@@ -8,3 +8,12 @@
 
 - _zachhallam_ — LIGHTHOUSE KEEPER (EP.03, 22 Dec, «Can I be the lighthouse keeper, please?») — name consent: asked
 - del.un08 — council chamber builder? (owner reel, 22 Dec) — asked if they want it as a job
+
+## 2026-12-22 15:40 UTC (from owner's screen recording)
+| username | job | source | name consent |
+|---|---|---|---|
+| niels_de_knop | GOLDSMITH | EP.03 comment | asked |
+| dark_wolfy36 | HEALER (= doctor) | EP.03 comment | asked |
+| lina_elmxx | DOCTOR | EP.03 comment | asked |
+| francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | asked |
+| _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |

@@ -16,3 +16,4 @@
 - Decision: THE UNDERGROUND = new district behind the ridge door, opens at 200 real followers. Those who asked first get first pick there (internal note — never promised publicly with a date).
 
 - del.un08 — the first council chamber (owner reel, 22 Dec)
+- 2026-12-22 lowry_pattersonmusic asked again on EP.03 "Can I live underground" (already first on the underground list)

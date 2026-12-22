@@ -1,5 +1,10 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-22 15:45 UTC (owner's screen recording; Windsor 5 h behind)
+- 8 new comments answered (@mention): 5 new jobs — goldsmith (niels_de_knop), healer (dark_wolfy36), doctor (lina_elmxx), second lighthouse keeper (francesco_analfino with _zachhallam_), occultist researcher (_jackmeds_). Doctor now taken → the infirmary lights up on the map.
+- Friend tag: robbedeknop → roos_dc. Vote BOAT/CHURCH: CHURCH 2 (disappointingdan12, roos_dc on the EP.02 post), BOAT 0; robbedeknop's church prayer is not a one-word vote (not counted).
+- Tip: EP.04 can open on the new jobs — "the island has a doctor, a goldsmith and two keepers now" (names only with consent).
+
 ## 2026-12-22 13:45 UTC (routine)
 - **Followers 46 (+8 since 10:45 — EP.03 effect).** EP.03: reach 782, 20 likes, 16 comments, 2 saves, 1 share, avg watch 11.6 s. EP.01 reach 1,220 · EP.02 1,090 · owner reel 134 · HOW TO PLAY 7. (Views field empty in Windsor today; reach used.)
 - Comments cache is 3 h 31 min old: no comments after 10:00 UTC visible yet, so no new replies sent (the 5 known ones were answered at 12:55 by @mention). Owner: if you see unanswered comments in the app, send a screenshot or reply by hand.
