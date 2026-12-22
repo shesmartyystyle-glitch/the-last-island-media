@@ -82,6 +82,15 @@
    "ry": 22
   },
   {
+   "at": 200,
+   "name": "THE UNDERGROUND",
+   "text": "The door in the ridge opens. Homes under the rock, lit by lanterns. Citizens asked for it first.",
+   "x": 214,
+   "y": -640,
+   "rx": 46,
+   "ry": 40
+  },
+  {
    "at": 300,
    "name": "LIGHTHOUSE QUARTER",
    "text": "Homes climb the cliff under the lighthouse.",
@@ -101,12 +110,12 @@
   },
   {
    "at": 10000,
-   "name": "THE RIDGE OPENS",
-   "text": "The door in the rock opens. Nobody knows what is inside.",
+   "name": "THE DEEP DOOR",
+   "text": "Something is deeper than the underground. Nobody knows what.",
    "x": 214,
-   "y": -640,
-   "rx": 40,
-   "ry": 40
+   "y": -600,
+   "rx": 30,
+   "ry": 30
   }
  ]
 }

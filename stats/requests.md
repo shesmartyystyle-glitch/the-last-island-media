@@ -10,3 +10,7 @@
 ## 2026-12-20 – 22 (late routine, merged)
 - fallen290412 — live underground next to lowry_pattersonmusic (EP.02)
 - miguelms.1999 — a small house in the rocks under the lighthouse (Reel DhPfwREAYj0, 22 Dec)
+
+## Underground (district decision 2026-12-22, owner YES)
+- Requests: lowry_pattersonmusic (2026-12-19 "Can I live underground?"), fallen290412 (2026-12-20 "underground next to him", 2026-12-22 "waiting for our underground homes", "someone open it").
+- Decision: THE UNDERGROUND = new district behind the ridge door, opens at 200 real followers. Those who asked first get first pick there (internal note — never promised publicly with a date).
