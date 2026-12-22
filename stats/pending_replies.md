@@ -1,8 +1,8 @@
-# Pending replies (owner saw these in the app; Windsor cache had not delivered them yet)
-Remove a line once replied (or once the.last.island.tv already replied by hand).
-
-- fallen290412 · EP.03 · "We're waiting for our underground homes" (asks when) → "the door in the rock opens when the island reaches 200 citizens 🔒 we're at N now — the ridge is listening" (N = real followers_count)
-- fallen290412 · EP.02, reply under our comment · "@the.last.island.tv someone open it" → "not yet… the ridge isn't ready 👀 keep an eye on the signal"
-- del.un08 · owner reel 18022576787952884 · "I'd build the first council chamber" → "a council chamber 🏛 love that — the island will need one when the votes get bigger. want that as your job?"
-- _zachhallam_ · EP.03 · "Can I be the lighthouse keeper, please?" → "the lighthouse is yours 🗼 noted you as the keeper — want your name on the map?" (+ stats/jobs.md, state.json LIGHTHOUSE KEEPER open:false, no name)
-- disappointingdan12 · EP.03 · "Church" → tie-break vote CHURCH; reply "church — counted ⛪"
+# Pending replies
+(empty) — 22 Dec 12:55 UTC: the 5 pending replies were sent as @mention comments (owner: «Пиши сама»), because the Windsor cache was 2h44m old and had no comment_ids.
+When these comments appear in the data, do NOT reply under them again — they are answered:
+- fallen290412 EP.03 (underground) → our comment 18399398107225207
+- _zachhallam_ EP.03 (lighthouse keeper) → 18036893753775372
+- disappointingdan12 EP.03 (Church vote) → 18516264079096695
+- fallen290412 EP.02 (someone open it) → 17975879333961930
+- del.un08 owner reel (council chamber) → 17962344900298809

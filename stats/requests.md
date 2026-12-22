@@ -14,3 +14,5 @@
 ## Underground (district decision 2026-12-22, owner YES)
 - Requests: lowry_pattersonmusic (2026-12-19 "Can I live underground?"), fallen290412 (2026-12-20 "underground next to him", 2026-12-22 "waiting for our underground homes", "someone open it").
 - Decision: THE UNDERGROUND = new district behind the ridge door, opens at 200 real followers. Those who asked first get first pick there (internal note — never promised publicly with a date).
+
+- del.un08 — the first council chamber (owner reel, 22 Dec)
