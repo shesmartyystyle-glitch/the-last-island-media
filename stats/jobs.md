@@ -14,10 +14,11 @@
 |---|---|---|---|
 | niels_de_knop | GOLDSMITH | EP.03 comment | YES (22 Dec 16:20) |
 | dark_wolfy36 | HEALER (= doctor) | EP.03 comment | YES (22 Dec 15:46) |
-| lina_elmxx | DOCTOR | EP.03 comment | asked |
+| lina_elmxx | DOCTOR | EP.03 comment | YES (22 Dec 18:53) |
 | francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | asked |
 | _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |
 | roos_dc | WITCH | EP.03 comment | — |
 | matthew.roth_ | FISHER (JOIN) | EP.03 | not asked |
-| dylanbeal072 | CHURCH (asked what role) | EP.03 | — |
+| dylanbeal072 | DEACON (church) | EP.03 | asked (22 Dec 20:05) |
 | del.un08 | COUNCILLOR? (asked) | reel 18022576787952884 | — |
+| she.s.martyy | FLORIST | EP.03 comment | asked (22 Dec 20:05) |

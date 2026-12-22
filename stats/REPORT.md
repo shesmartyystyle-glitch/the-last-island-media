@@ -1,3 +1,9 @@
+## 2026-12-22 20:05 UTC (covers 17:37/18:37/19:37 runs)
+- Followers 50 (+2): THE HARBOUR milestone reached (map shows it from state.json).
+- Replies: lina_elmxx (doctor, name YES), dylanbeal072 (deacon, asked about name), dark_wolfy36 (thanks), she.s.martyy (florist, asked about name).
+- Vote unchanged: CHURCH 5 / BOAT 0, closes 23 Dec 10:25 UTC.
+- Tip: the Harbour is open now; a short reel "the island reached the sea" would honour 50 real followers.
+
 ## 2026-12-22 16:45 UTC (hourly)
 - Followers 48 (no change). 2 new replies answered in thread: dark_wolfy36 (name YES + asks for a small tower → Interiors list), niels_de_knop (name YES, goldsmith). lowry_pattersonmusic "haha" seen.
 - Map: GOLDSMITH and HEALER now show names (consent given). Vote unchanged: CHURCH 5 / BOAT 0, closes 23 Dec 10:25 UTC.
