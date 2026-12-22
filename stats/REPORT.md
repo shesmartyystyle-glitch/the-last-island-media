@@ -1,5 +1,9 @@
 # Отчёт (обновляется автоматически)
 
+## 2026-12-22 15:40 UTC (hourly check)
+- Windsor cache 5.5 h old (19,853 s): no new comments visible; all visible ones already answered. The 8 comments from the owner's recording were answered at 15:40 UTC (see pending_replies.md).
+- Direct Instagram API setup in progress (Meta app "TLI Comments", unified login, system-user token) — will replace Windsor for reading comments.
+
 ## 2026-12-22 15:45 UTC (owner's screen recording; Windsor 5 h behind)
 - 8 new comments answered (@mention): 5 new jobs — goldsmith (niels_de_knop), healer (dark_wolfy36), doctor (lina_elmxx), second lighthouse keeper (francesco_analfino with _zachhallam_), occultist researcher (_jackmeds_). Doctor now taken → the infirmary lights up on the map.
 - Friend tag: robbedeknop → roos_dc. Vote BOAT/CHURCH: CHURCH 2 (disappointingdan12, roos_dc on the EP.02 post), BOAT 0; robbedeknop's church prayer is not a one-word vote (not counted).
