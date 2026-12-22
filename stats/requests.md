@@ -9,7 +9,7 @@
 
 ## 2026-12-20 – 22 (late routine, merged)
 - fallen290412 — live underground next to lowry_pattersonmusic (EP.02)
-- miguelms.1999 — a small house in the rocks under the lighthouse (Reel DhPfwREAYj0, 22 Dec)
+- miguelms.1999 — a small house in the rocks under the lighthouse (Reel DhPfwREAYj0, 22 Dec) — on the island map since 22 Dec: LIGHTHOUSE QUARTER (white houses on cliff terraces under the lighthouse, opens at 300). Internal note only; no promise of a specific home.
 
 ## Underground (district decision 2026-12-22, owner YES)
 - Requests: lowry_pattersonmusic (2026-12-19 "Can I live underground?"), fallen290412 (2026-12-20 "underground next to him", 2026-12-22 "waiting for our underground homes", "someone open it").
