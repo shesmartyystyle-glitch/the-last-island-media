@@ -13,7 +13,7 @@
 | username | job | source | name consent |
 |---|---|---|---|
 | niels_de_knop | GOLDSMITH | EP.03 comment | YES (22 Dec 16:20) |
-| dark_wolfy36 | HEALER (= doctor) | EP.03 comment | YES (22 Dec 15:46) |
+| dark_wolfy36 | HEALER (= doctor), "secretly a necromancer" | EP.03 comment | YES (22 Dec 15:46) |
 | lina_elmxx | DOCTOR | EP.03 comment | YES (22 Dec 18:53) |
 | francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | asked |
 | _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |

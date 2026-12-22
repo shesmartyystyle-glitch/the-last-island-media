@@ -1,3 +1,7 @@
+## 2026-12-22 20:40 UTC
+- Followers 50 (no change). 1 reply: dark_wolfy36 ("secretly a necromancer" — noted for their tower room).
+- Vote unchanged: CHURCH 5 / BOAT 0.
+
 ## 2026-12-22 20:05 UTC (covers 17:37/18:37/19:37 runs)
 - Followers 50 (+2): THE HARBOUR milestone reached (map shows it from state.json).
 - Replies: lina_elmxx (doctor, name YES), dylanbeal072 (deacon, asked about name), dark_wolfy36 (thanks), she.s.martyy (florist, asked about name).
