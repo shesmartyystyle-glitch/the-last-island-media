@@ -1,3 +1,8 @@
+## 2026-12-22 22:40 UTC
+- Followers 51. del.un08 accepted COUNCILLOR (added to jobs, name not shown — consent asked).
+- Vote unchanged: CHURCH 5 / BOAT 0.
+- Tip: the council chamber is a natural building to show in EP.04 alongside the church.
+
 ## 2026-12-22 22:16 UTC
 - Followers 51 (+1). 2 replies: _zachhallam_ and francesco_analfino said YES to their names on the map (lighthouse keepers) — added to state.json jobs.
 - Vote unchanged: CHURCH 5 / BOAT 0 (closes 23 Dec 10:25 UTC).

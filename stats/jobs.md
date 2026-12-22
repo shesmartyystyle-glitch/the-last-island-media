@@ -7,7 +7,7 @@
 | karen.scoliers | teacher | EP.02 "ill be the teacher" | asked 20 Dec, waiting |
 
 - _zachhallam_ — LIGHTHOUSE KEEPER (EP.03, 22 Dec, «Can I be the lighthouse keeper, please?») — name consent: YES (22 Dec 20:42 «Yes please»)
-- del.un08 — council chamber builder? (owner reel, 22 Dec) — asked if they want it as a job
+- del.un08 — COUNCILLOR (said «yup!» 22 Dec 22:36) — name consent: asked
 
 ## 2026-12-22 15:40 UTC (from owner's screen recording)
 | username | job | source | name consent |
@@ -20,5 +20,5 @@
 | roos_dc | WITCH | EP.03 comment | — |
 | matthew.roth_ | FISHER (JOIN) | EP.03 | not asked |
 | dylanbeal072 | DEACON (church) | EP.03 | asked (22 Dec 20:05) |
-| del.un08 | COUNCILLOR? (asked) | reel 18022576787952884 | — |
+| del.un08 | COUNCILLOR | reel 18022576787952884 | asked |
 | she.s.martyy | FLORIST | EP.03 comment | asked (22 Dec 20:05) |
