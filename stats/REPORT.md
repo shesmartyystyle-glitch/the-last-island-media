@@ -1,3 +1,8 @@
+## 2026-12-23 18:38 UTC — hourly
+- Followers 51 (no change). 2 new replies: annasophiacuevas_dabest asked for BAKER (yes, consent asked), dark_wolfy36 thanks.
+- Insights still error 10 (permission) — owner must re-grant in Meta.
+- Tip: the baker request is a nice small story beat for a future episode (first bread on the island) — no promise made.
+
 ## 2026-12-23 17:39 UTC (hourly)
 - Followers 51. Game reel after 36 min: 2 likes, 3 comments (one ours). 2D/3D so far: 3D 1.
 - Replied: annasophiacuevas_dabest (3D), dark_wolfy36 («Yesss morreeee»).

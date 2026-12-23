@@ -23,3 +23,4 @@
 | del.un08 | COUNCILLOR | reel 18022576787952884 | YES |
 | she.s.martyy | FLORIST | EP.03 comment | asked (22 Dec 20:05) |
 | thechillywon | GUNSMITH | EP.03 comment 23 Dec | YES (23 Dec 15:46) |
+| BAKER | annasophiacuevas_dabest | name consent asked (2026-12-23 18:38 UTC) | already a citizen (woods house + pond) |
