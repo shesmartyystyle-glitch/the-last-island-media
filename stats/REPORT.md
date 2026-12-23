@@ -1,3 +1,8 @@
+## 2026-12-23 17:39 UTC (hourly)
+- Followers 51. Game reel after 36 min: 2 likes, 3 comments (one ours). 2D/3D so far: 3D 1.
+- Replied: annasophiacuevas_dabest (3D), dark_wolfy36 («Yesss morreeee»).
+- Tip: owner can pin our 2D/3D comment in the app.
+
 ## 2026-12-23 17:01 UTC — GAME REEL PUBLISHED
 - Reel 18133373591310019 https://www.instagram.com/reel/DhTHYmHhLcQ/ (container 18106007435174787), cover = unique 2D|3D split, caption as approved (no vote result: EP.04 holds it). Followers at publish: 51.
 - Watch: 2D / 3D answers in comments → stats/requests.md.

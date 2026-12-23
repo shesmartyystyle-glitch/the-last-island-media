@@ -22,3 +22,6 @@
 | username | home | their words | date |
 |---|---|---|---|
 | dark_wolfy36 (healer) | — (not a citizen yet) | "could I have a small tower? You know, it helps." | 2026-12-22 |
+
+## 2D vs 3D (game reel 23 Dec)
+- annasophiacuevas_dabest — 3D ("3d looks cool")
