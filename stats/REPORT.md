@@ -1,3 +1,7 @@
+## 2026-12-23 12:38 UTC (hourly, covers the 11:37 and 12:37 runs)
+- Followers 51. No new comments. Vote closed: CHURCH 5 / BOAT 1.
+- Tip: quiet day before the 17:00 UTC game reel; reply fast to the first comments after it.
+
 ## 2026-12-23 10:38 UTC (hourly)
 - Followers 51. No new comments since 09:38.
 - EP.03 tie-break CLOSED 10:25 UTC — final: CHURCH 5 (disappointingdan12, roos_dc, lina_elmxx, dylanbeal072, niels_de_knop) / BOAT 1 (_lewisflower). Winner CHURCH. Matches the EP.04 draft (no re-render needed).
