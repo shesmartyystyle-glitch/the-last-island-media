@@ -3,19 +3,18 @@
   "population": 51,
   "capacity": 100000,
   "vote": {
-    "question": "TIE-BREAK",
+    "question": "NEXT VOTE",
     "options": [
-      "BOAT",
-      "CHURCH"
+      "LIGHTHOUSE TOP",
+      "MARKET"
     ],
-    "closes": "2026-12-23T10:25:00Z",
-    "status": "closed",
-    "closed": "2026-12-23T10:25Z",
-    "result": {
-      "CHURCH": 5,
-      "BOAT": 1
-    },
-    "winner": "CHURCH"
+    "opened": "2026-12-23T21:35:00Z",
+    "closes": "2026-12-24T21:35:00Z",
+    "media": "18021881147967318",
+    "counts": {
+      "LIGHTHOUSE TOP": 0,
+      "MARKET": 0
+    }
   },
   "jobs": [
     {
@@ -176,5 +175,21 @@
   "waiting": {
     "THE UNDERGROUND": 2
   },
-  "waiting_note": "Citizens who asked in the comments to live in a district before it opens (EP.02/EP.03: lowry_pattersonmusic, fallen290412). Count only, no names."
+  "waiting_note": "Citizens who asked in the comments to live in a district before it opens (EP.02/EP.03: lowry_pattersonmusic, fallen290412). Count only, no names.",
+  "previous_vote": {
+    "question": "TIE-BREAK",
+    "options": [
+      "BOAT",
+      "CHURCH"
+    ],
+    "closes": "2026-12-23T10:25:00Z",
+    "status": "closed",
+    "closed": "2026-12-23T10:25Z",
+    "result": {
+      "CHURCH": 5,
+      "BOAT": 1
+    },
+    "winner": "CHURCH"
+  },
+  "episode": "EP.04"
 }
