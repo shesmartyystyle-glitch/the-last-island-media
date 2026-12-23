@@ -1,52 +1,52 @@
 [
- {
-  "id": "TLI-0004",
-  "h": "f06bd79f0d23017fd2dcba97cfbc40ce011a0957ac94a7d88c64cca1fb38d9a9",
-  "name": "robbedeknop",
-  "job": "PRIEST",
-  "home": 4,
-  "since": "2026-12-19"
- },
- {
-  "id": "TLI-0003",
-  "h": "4baf3e7b03d92373277a12aa3fbb39c2adc880d4548cb9d7b8118890a46f7aa5",
-  "name": null,
-  "job": "FISHER",
-  "home": 3,
-  "since": "2026-12-18"
- },
- {
-  "id": "TLI-0002",
-  "h": "5e4cba1c7235dcfb4338c89cec2ed0cd6204ce2e3b1415f70674ce0b938b69e0",
-  "name": null,
-  "job": "CITIZEN",
-  "home": 2,
-  "since": "2026-12-18"
- },
- {
-  "id": "TLI-0005",
-  "h": "29e4fcf7e3463b9760446c2d043c263a9db5b3b73d7ad257b7e698adc3299a1d",
-  "name": null,
-  "job": "CITIZEN",
-  "home": 5,
-  "since": "2026-12-18"
- },
- {
-  "id": "TLI-0006",
-  "h": "1509f770df8ba509fb544ce15c26d8683cbd1d772b820aee4b3647f98d2b8aae",
-  "name": null,
-  "job": "FISHER",
-  "home": 6,
-  "since": "2026-12-22",
-  "near": []
- },
- {
-  "id": "TLI-0007",
-  "h": "714e764d2b535167089c3616ae96dde1f9c3e64121ddde2d99e9885446ad9604",
-  "name": null,
-  "job": "OCCULTIST RESEARCHER",
-  "home": 7,
-  "since": "2026-12-22",
-  "near": []
- }
+  {
+    "id": "TLI-0004",
+    "h": "f06bd79f0d23017fd2dcba97cfbc40ce011a0957ac94a7d88c64cca1fb38d9a9",
+    "name": "robbedeknop",
+    "job": "PRIEST",
+    "home": 4,
+    "since": "2026-12-19"
+  },
+  {
+    "id": "TLI-0003",
+    "h": "4baf3e7b03d92373277a12aa3fbb39c2adc880d4548cb9d7b8118890a46f7aa5",
+    "name": null,
+    "job": "FISHER",
+    "home": 3,
+    "since": "2026-12-18"
+  },
+  {
+    "id": "TLI-0002",
+    "h": "5e4cba1c7235dcfb4338c89cec2ed0cd6204ce2e3b1415f70674ce0b938b69e0",
+    "name": null,
+    "job": "BAKER",
+    "home": 2,
+    "since": "2026-12-18"
+  },
+  {
+    "id": "TLI-0005",
+    "h": "29e4fcf7e3463b9760446c2d043c263a9db5b3b73d7ad257b7e698adc3299a1d",
+    "name": null,
+    "job": "CITIZEN",
+    "home": 5,
+    "since": "2026-12-18"
+  },
+  {
+    "id": "TLI-0006",
+    "h": "1509f770df8ba509fb544ce15c26d8683cbd1d772b820aee4b3647f98d2b8aae",
+    "name": null,
+    "job": "FISHER",
+    "home": 6,
+    "since": "2026-12-22",
+    "near": []
+  },
+  {
+    "id": "TLI-0007",
+    "h": "714e764d2b535167089c3616ae96dde1f9c3e64121ddde2d99e9885446ad9604",
+    "name": null,
+    "job": "OCCULTIST RESEARCHER",
+    "home": 7,
+    "since": "2026-12-22",
+    "near": []
+  }
 ]
