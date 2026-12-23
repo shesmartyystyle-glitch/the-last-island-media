@@ -22,4 +22,4 @@
 | dylanbeal072 | DEACON (church) | EP.03 | asked (22 Dec 20:05) |
 | del.un08 | COUNCILLOR | reel 18022576787952884 | YES |
 | she.s.martyy | FLORIST | EP.03 comment | asked (22 Dec 20:05) |
-| thechillywon | GUNSMITH | EP.03 comment 23 Dec | asked |
+| thechillywon | GUNSMITH | EP.03 comment 23 Dec | YES (23 Dec 15:46) |
