@@ -23,7 +23,7 @@
 | del.un08 | COUNCILLOR | reel 18022576787952884 | YES |
 | she.s.martyy | FLORIST | EP.03 comment | asked (22 Dec 20:05) |
 | thechillywon | GUNSMITH | EP.03 comment 23 Dec | YES (23 Dec 15:46) |
-| BAKER | annasophiacuevas_dabest | name consent asked (2026-12-23 18:38 UTC) | already a citizen (woods house + pond) |
+| BAKER | annasophiacuevas_dabest | name consent YES (2026-12-23 19:26 UTC «YESSS PLZ») | already a citizen (woods house + pond) |
 
 ## 2026-12-23 ~22:00 UTC — world built from comments
 - DEACON @dylanbeal072 on the church board (consent given).

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:38Z",
+  "updated": "2026-12-23T19:38Z",
   "population": 51,
   "capacity": 100000,
   "vote": {
@@ -94,7 +94,8 @@
     },
     {
       "job": "BAKER",
-      "open": true
+      "name": "annasophiacuevas_dabest",
+      "home": null
     }
   ],
   "note": "Names appear only with the citizen's consent. Every number here is real (followers on @the.last.island.tv).",

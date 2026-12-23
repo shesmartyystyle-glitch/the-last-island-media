@@ -1,3 +1,9 @@
+## 2026-12-23 19:38 UTC — hourly
+- Followers 51 (no change). 3 replies: dark_wolfy36 (joke), annasophiacuevas_dabest (baker name YES → BAKER on the map), dylanbeal072 (deacon name YES).
+- Vote final unchanged: CHURCH 5 · BOAT 1.
+- Insights still error 10 (owner must re-grant the permission in Meta).
+- Tips: 1) EP.04 can thank the new baker and deacon by name; 2) 51 → 60 for THE STORM: a friend-tag ask in the EP.04 caption helps.
+
 ## 2026-12-23 18:38 UTC — hourly
 - Followers 51 (no change). 2 new replies: annasophiacuevas_dabest asked for BAKER (yes, consent asked), dark_wolfy36 thanks.
 - Insights still error 10 (permission) — owner must re-grant in Meta.

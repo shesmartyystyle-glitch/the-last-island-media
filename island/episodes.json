@@ -1,0 +1,20 @@
+{
+  "note": "Every episode is a floor of the island. An episode changes the map only once it is published. Facts only: what really happened in each episode.",
+  "episodes": [
+    { "ep": "EP.01", "title": "An island that doesn't exist on any map", "date": "2026-12-18", "published": true,
+      "url": "https://www.instagram.com/reel/DhFr2zUAc_I/",
+      "changes": [ { "text": "The first windows lit up: one home for every follower", "place": "street" },
+                   { "text": "Home 0001, the first house", "home": 1 } ] },
+    { "ep": "EP.02", "title": "The ridge answered", "date": "2026-12-19", "published": true,
+      "url": "https://www.instagram.com/reel/DhIzmxFA1Ef/",
+      "changes": [ { "text": "You voted SIGNAL: the door in the ridge answered", "milestone": "THE UNDERGROUND" },
+                   { "text": "The pond by the woods house, because you asked for it", "place": "tree" },
+                   { "text": "Jobs were announced", "place": "school" } ] },
+    { "ep": "EP.03", "title": "Your jobs begin", "date": "2026-12-22", "published": true,
+      "url": "https://www.instagram.com/reel/DhP1U5zAcFa/",
+      "changes": [ { "text": "The lower quay opened: school, infirmary, builders' yard, explorers' lodge", "place": "school" },
+                   { "text": "The vote was a tie, BOAT or CHURCH: a tie-break decides the square", "place": "square" } ] },
+    { "ep": "EP.04", "title": "The vote result", "published": false, "unlocks": ["church"],
+      "teaser": "The tie-break is closed. What gets built on the square comes out in EP.04.", "place": "square" }
+  ]
+}
