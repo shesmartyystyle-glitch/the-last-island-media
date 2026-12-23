@@ -1,3 +1,7 @@
+## 2026-12-23 21:37 UTC — hourly
+- EP.04 live 3 min: first comment dark_wolfy36 («HEALER HERE»), replied. Followers 51. Vote LIGHTHOUSE TOP 0 · MARKET 0 (no votes yet). Insights still error 10.
+- Tip: the first hour decides reach — reply fast to every EP.04 comment.
+
 ## 2026-12-23 20:37 UTC — hourly
 - Followers 51, no new comments, nothing to answer. Vote final CHURCH 5 · BOAT 1. Insights still error 10.
 - Tip: the next lift comes with EP.04; keep the friend-tag ask in its caption.
