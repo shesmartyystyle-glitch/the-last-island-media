@@ -1,3 +1,8 @@
+## 2026-12-23 07:40 UTC
+- Followers 51. 3 replies: thechillywon asked for GUNSMITH (new job, name consent asked); _lewisflower voted BOAT; del.un08 said yes to name on the map (councillor).
+- Vote: CHURCH 5 / BOAT 1 (closes 10:25 UTC today).
+- Tip: new jobs keep arriving overnight — a jobs-board shot in EP.04 with real requests (gunsmith, councillor, keepers) honours them.
+
 ## 2026-12-22 22:40 UTC
 - Followers 51. del.un08 accepted COUNCILLOR (added to jobs, name not shown — consent asked).
 - Vote unchanged: CHURCH 5 / BOAT 0.

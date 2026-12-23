@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:40:00Z",
+  "updated": "2026-12-23T07:40:00Z",
   "population": 51,
   "capacity": 100000,
   "vote": {
@@ -76,6 +76,11 @@
     },
     {
       "job": "COUNCILLOR",
+      "name": "del.un08",
+      "home": null
+    },
+    {
+      "job": "GUNSMITH",
       "name": null,
       "home": null
     }
