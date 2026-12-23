@@ -1,3 +1,8 @@
+## 2026-12-23 22:40 UTC — hourly
+- Followers 52 (+1). 4 replies on EP.04: matthew.roth_ (fisher TLI-0006 confirmed, name consent asked), vinikamoura (MARKET), francesco_analfino (LIGHTHOUSE TOP), dark_wolfy36.
+- Vote: LIGHTHOUSE TOP 1 · MARKET 1 (closes 24 Dec 21:35 UTC). Insights still error 10.
+- Tip: the vote is tied early, a reminder in stories (when allowed) would help.
+
 ## 2026-12-23 21:37 UTC — hourly
 - EP.04 live 3 min: first comment dark_wolfy36 («HEALER HERE»), replied. Followers 51. Vote LIGHTHOUSE TOP 0 · MARKET 0 (no votes yet). Insights still error 10.
 - Tip: the first hour decides reach — reply fast to every EP.04 comment.

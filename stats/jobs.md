@@ -18,7 +18,7 @@
 | francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | YES (22 Dec 20:43 «HELL YEAH») |
 | _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |
 | roos_dc | WITCH | EP.03 comment | — |
-| matthew.roth_ | FISHER (JOIN) | EP.03 | not asked |
+| matthew.roth_ | FISHER (JOIN) | EP.03 | name consent asked 2026-12-23 |
 | dylanbeal072 | DEACON (church) | EP.03 | YES (EP.03 reply «I'd like my name on the map hell yea») |
 | del.un08 | COUNCILLOR | reel 18022576787952884 | YES |
 | she.s.martyy | FLORIST | EP.03 comment | asked (22 Dec 20:05) |

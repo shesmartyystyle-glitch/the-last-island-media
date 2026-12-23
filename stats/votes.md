@@ -5,8 +5,10 @@ Opened 2026-12-23 21:35 UTC (our comment under EP.04, Reel 18021881147967318). C
 
 | Username | Vote | Comment id | Time UTC |
 |---|---|---|---|
+| francesco_analfino | LIGHTHOUSE TOP | 18116024009264904 | 2026-12-23 21:53 |
+| vinikamoura | MARKET | 17961115770272623 | 2026-12-23 22:15 |
 
-Count: LIGHTHOUSE TOP 0 · MARKET 0
+Count: LIGHTHOUSE TOP 1 · MARKET 1
 
 ## EP.03 tie-break (closed 2026-12-23 10:25 UTC)
 CHURCH 5 · BOAT 1 — winner CHURCH (shown in EP.04).
