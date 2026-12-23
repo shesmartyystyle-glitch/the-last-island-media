@@ -19,8 +19,16 @@
 | _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |
 | roos_dc | WITCH | EP.03 comment | — |
 | matthew.roth_ | FISHER (JOIN) | EP.03 | not asked |
-| dylanbeal072 | DEACON (church) | EP.03 | asked (22 Dec 20:05) |
+| dylanbeal072 | DEACON (church) | EP.03 | YES (EP.03 reply «I'd like my name on the map hell yea») |
 | del.un08 | COUNCILLOR | reel 18022576787952884 | YES |
 | she.s.martyy | FLORIST | EP.03 comment | asked (22 Dec 20:05) |
 | thechillywon | GUNSMITH | EP.03 comment 23 Dec | YES (23 Dec 15:46) |
 | BAKER | annasophiacuevas_dabest | name consent asked (2026-12-23 18:38 UTC) | already a citizen (woods house + pond) |
+
+## 2026-12-23 ~22:00 UTC — world built from comments
+- DEACON @dylanbeal072 on the church board (consent given).
+- TEACHER claimed by karen.scoliers (EP.02); name hidden until she says yes → school board: «A teacher has signed up».
+- BAKER: open job, bakery built at the end of the street (annasophiacuevas_dabest asked; name consent asked).
+- GOLDSMITH workshop with @niels_de_knop (asked for his name on the map).
+- COUNCIL CHAMBER on the square (del.un08: «feel free to add it!»).
+- THE UNDERGROUND: 2 citizens asked to live there first (lowry_pattersonmusic, fallen290412) → shown as a count on the door tablet.

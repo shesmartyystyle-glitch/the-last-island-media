@@ -1,170 +1,179 @@
 {
- "updated": "2026-12-23T18:38Z",
- "population": 51,
- "capacity": 100000,
- "vote": {
-  "question": "TIE-BREAK",
-  "options": [
-   "BOAT",
-   "CHURCH"
+  "updated": "2026-12-23T18:38Z",
+  "population": 51,
+  "capacity": 100000,
+  "vote": {
+    "question": "TIE-BREAK",
+    "options": [
+      "BOAT",
+      "CHURCH"
+    ],
+    "closes": "2026-12-23T10:25:00Z",
+    "status": "closed",
+    "closed": "2026-12-23T10:25Z",
+    "result": {
+      "CHURCH": 5,
+      "BOAT": 1
+    },
+    "winner": "CHURCH"
+  },
+  "jobs": [
+    {
+      "job": "PRIEST",
+      "name": "robbedeknop",
+      "home": 4
+    },
+    {
+      "job": "TEACHER",
+      "name": null,
+      "home": null,
+      "claimed": true
+    },
+    {
+      "job": "FISHER",
+      "name": null,
+      "home": 3
+    },
+    {
+      "job": "LIGHTHOUSE KEEPER",
+      "name": "_zachhallam_ & francesco_analfino",
+      "home": null
+    },
+    {
+      "job": "DOCTOR",
+      "name": "lina_elmxx",
+      "home": null
+    },
+    {
+      "job": "BUILDER",
+      "open": true
+    },
+    {
+      "job": "EXPLORER",
+      "open": true
+    },
+    {
+      "job": "GOLDSMITH",
+      "name": "niels_de_knop",
+      "home": null
+    },
+    {
+      "job": "OCCULTIST RESEARCHER",
+      "name": null,
+      "home": null
+    },
+    {
+      "job": "HEALER",
+      "name": "dark_wolfy36",
+      "home": null
+    },
+    {
+      "job": "WITCH",
+      "name": null,
+      "home": null
+    },
+    {
+      "job": "DEACON",
+      "name": "dylanbeal072",
+      "home": null
+    },
+    {
+      "job": "FLORIST",
+      "name": null,
+      "home": null
+    },
+    {
+      "job": "COUNCILLOR",
+      "name": "del.un08",
+      "home": null
+    },
+    {
+      "job": "GUNSMITH",
+      "name": "thechillywon",
+      "home": null
+    },
+    {
+      "job": "BAKER",
+      "open": true
+    }
   ],
-  "closes": "2026-12-23T10:25:00Z",
-  "status": "closed",
-  "closed": "2026-12-23T10:25Z",
-  "result": {
-   "CHURCH": 5,
-   "BOAT": 1
+  "note": "Names appear only with the citizen's consent. Every number here is real (followers on @the.last.island.tv).",
+  "milestones": [
+    {
+      "at": 26,
+      "name": "WOODS EDGE",
+      "text": "The plateau is full. Homes spread to the edge of the woods.",
+      "x": 250,
+      "y": -348,
+      "rx": 90,
+      "ry": 26
+    },
+    {
+      "at": 50,
+      "name": "THE HARBOUR",
+      "text": "A pier and the fisher's boat. The island can reach the sea.",
+      "x": -150,
+      "y": -6,
+      "rx": 150,
+      "ry": 28
+    },
+    {
+      "at": 60,
+      "name": "THE STORM",
+      "text": "If 60 citizens live here before the storm, the lighthouse stays lit.",
+      "x": -372,
+      "y": -420,
+      "rx": 60,
+      "ry": 60
+    },
+    {
+      "at": 100,
+      "name": "OLD TOWN",
+      "text": "A square, a well and the first street, between the lighthouse and the plateau.",
+      "x": -290,
+      "y": -318,
+      "rx": 60,
+      "ry": 22
+    },
+    {
+      "at": 200,
+      "name": "THE UNDERGROUND",
+      "text": "The door in the ridge opens. Homes under the rock, lit by lanterns. Citizens asked for it first.",
+      "x": 214,
+      "y": -640,
+      "rx": 46,
+      "ry": 40
+    },
+    {
+      "at": 300,
+      "name": "LIGHTHOUSE QUARTER",
+      "text": "Homes climb the cliff under the lighthouse.",
+      "x": -400,
+      "y": -250,
+      "rx": 60,
+      "ry": 80
+    },
+    {
+      "at": 1000,
+      "name": "CITY OF WINDOWS",
+      "text": "The mountain side fills with light.",
+      "x": 60,
+      "y": -440,
+      "rx": 150,
+      "ry": 90
+    },
+    {
+      "at": 10000,
+      "name": "THE DEEP DOOR",
+      "text": "Something is deeper than the underground. Nobody knows what.",
+      "x": 214,
+      "y": -600,
+      "rx": 30,
+      "ry": 30
+    }
+  ],
+  "waiting": {
+    "THE UNDERGROUND": 2
   },
-  "winner": "CHURCH"
- },
- "jobs": [
-  {
-   "job": "PRIEST",
-   "name": "robbedeknop",
-   "home": 4
-  },
-  {
-   "job": "TEACHER",
-   "name": null,
-   "home": null
-  },
-  {
-   "job": "FISHER",
-   "name": null,
-   "home": 3
-  },
-  {
-   "job": "LIGHTHOUSE KEEPER",
-   "name": "_zachhallam_ & francesco_analfino",
-   "home": null
-  },
-  {
-   "job": "DOCTOR",
-   "name": "lina_elmxx",
-   "home": null
-  },
-  {
-   "job": "BUILDER",
-   "open": true
-  },
-  {
-   "job": "EXPLORER",
-   "open": true
-  },
-  {
-   "job": "GOLDSMITH",
-   "name": "niels_de_knop",
-   "home": null
-  },
-  {
-   "job": "OCCULTIST RESEARCHER",
-   "name": null,
-   "home": null
-  },
-  {
-   "job": "HEALER",
-   "name": "dark_wolfy36",
-   "home": null
-  },
-  {
-   "job": "WITCH",
-   "name": null,
-   "home": null
-  },
-  {
-   "job": "DEACON",
-   "name": null,
-   "home": null
-  },
-  {
-   "job": "FLORIST",
-   "name": null,
-   "home": null
-  },
-  {
-   "job": "COUNCILLOR",
-   "name": "del.un08",
-   "home": null
-  },
-  {
-   "job": "GUNSMITH",
-   "name": "thechillywon",
-   "home": null
-  }
- ],
- "note": "Names appear only with the citizen's consent. Every number here is real (followers on @the.last.island.tv).",
- "milestones": [
-  {
-   "at": 26,
-   "name": "WOODS EDGE",
-   "text": "The plateau is full. Homes spread to the edge of the woods.",
-   "x": 250,
-   "y": -348,
-   "rx": 90,
-   "ry": 26
-  },
-  {
-   "at": 50,
-   "name": "THE HARBOUR",
-   "text": "A pier and the fisher's boat. The island can reach the sea.",
-   "x": -150,
-   "y": -6,
-   "rx": 150,
-   "ry": 28
-  },
-  {
-   "at": 60,
-   "name": "THE STORM",
-   "text": "If 60 citizens live here before the storm, the lighthouse stays lit.",
-   "x": -372,
-   "y": -420,
-   "rx": 60,
-   "ry": 60
-  },
-  {
-   "at": 100,
-   "name": "OLD TOWN",
-   "text": "A square, a well and the first street, between the lighthouse and the plateau.",
-   "x": -290,
-   "y": -318,
-   "rx": 60,
-   "ry": 22
-  },
-  {
-   "at": 200,
-   "name": "THE UNDERGROUND",
-   "text": "The door in the ridge opens. Homes under the rock, lit by lanterns. Citizens asked for it first.",
-   "x": 214,
-   "y": -640,
-   "rx": 46,
-   "ry": 40
-  },
-  {
-   "at": 300,
-   "name": "LIGHTHOUSE QUARTER",
-   "text": "Homes climb the cliff under the lighthouse.",
-   "x": -400,
-   "y": -250,
-   "rx": 60,
-   "ry": 80
-  },
-  {
-   "at": 1000,
-   "name": "CITY OF WINDOWS",
-   "text": "The mountain side fills with light.",
-   "x": 60,
-   "y": -440,
-   "rx": 150,
-   "ry": 90
-  },
-  {
-   "at": 10000,
-   "name": "THE DEEP DOOR",
-   "text": "Something is deeper than the underground. Nobody knows what.",
-   "x": 214,
-   "y": -600,
-   "rx": 30,
-   "ry": 30
-  }
- ]
+  "waiting_note": "Citizens who asked in the comments to live in a district before it opens (EP.02/EP.03: lowry_pattersonmusic, fallen290412). Count only, no names."
 }
