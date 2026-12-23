@@ -1,3 +1,9 @@
+## 2026-12-23 10:38 UTC (hourly)
+- Followers 51. No new comments since 09:38.
+- EP.03 tie-break CLOSED 10:25 UTC — final: CHURCH 5 (disappointingdan12, roos_dc, lina_elmxx, dylanbeal072, niels_de_knop) / BOAT 1 (_lewisflower). Winner CHURCH. Matches the EP.04 draft (no re-render needed).
+- Insights still blocked (code 10) until the owner re-grants the permission in Meta.
+- Tip: in EP.04's comment, thank the 6 voters by count only, not names.
+
 ## 2026-12-23 09:38 UTC (hourly)
 - Followers 51. One unanswered comment (niels_de_knop «lets build the church!») answered in thread. No new comments otherwise.
 - Vote still open until 10:25 UTC: CHURCH 5 / BOAT 1 (_lewisflower BOAT).

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:38Z",
+ "updated": "2026-12-23T10:38Z",
  "population": 51,
  "capacity": 100000,
  "vote": {
@@ -8,7 +8,14 @@
    "BOAT",
    "CHURCH"
   ],
-  "closes": "2026-12-23T10:25:00Z"
+  "closes": "2026-12-23T10:25:00Z",
+  "status": "closed",
+  "closed": "2026-12-23T10:25Z",
+  "result": {
+   "CHURCH": 5,
+   "BOAT": 1
+  },
+  "winner": "CHURCH"
  },
  "jobs": [
   {
