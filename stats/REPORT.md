@@ -1,3 +1,9 @@
+## 2026-12-23 09:38 UTC (hourly)
+- Followers 51. One unanswered comment (niels_de_knop «lets build the church!») answered in thread. No new comments otherwise.
+- Vote still open until 10:25 UTC: CHURCH 5 / BOAT 1 (_lewisflower BOAT).
+- Owner rule: replies may use emojis now and then, varied and fitting.
+- Tip: the game reel goes out 17:00 UTC; expect a comment wave after it.
+
 ## 2026-12-23 08:43 UTC
 - Followers 51. No new comments this hour. Vote CHURCH 5 / BOAT 1 (closes 10:25 UTC).
 
