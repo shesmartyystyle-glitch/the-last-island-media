@@ -12,4 +12,6 @@ Your name only appears if you say yes.
 We're building two versions: the side view and a first-person 3D street. Which one should we build first?
 Comment 2D or 3D 👇
 
+Some scenes in this video are from the version we're still building.
+
 #thelastisland #indiegame #worldbuilding #interactivestory #gamedev
