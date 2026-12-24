@@ -1,3 +1,8 @@
+## 2026-12-24 14:40 UTC — hourly
+- Followers 61. NIGHT 1 (30 min): 4 likes, 4 comments (3 votes, all LIGHTHOUSE TOP; francesco's repeat not counted).
+- Vote now LIGHTHOUSE TOP 4 · MARKET 3 — the lead flipped after NIGHT 1. Closes 21:35 UTC.
+- Tip: the keeper format pulled votes within minutes — the call to action on screen works.
+
 ## 2026-12-24 13:40 UTC — hourly
 - Followers 60 — THE STORM threshold reached (milestones untouched; owner decides the post). No new comments.
 - Vote: LIGHTHOUSE TOP 2 · MARKET 3 (closes 21:35 UTC). Insights still error 10.
