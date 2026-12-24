@@ -16,6 +16,8 @@ Opened 2026-12-23 21:35 UTC (our comment under EP.04, Reel 18021881147967318). C
 | dylanbeal072 | LIGHTHOUSE TOP | 18083503526773389 | 2026-12-24 11:33 |
 
 Count: LIGHTHOUSE TOP 6 · MARKET 3
+
+**CLOSED 2026-12-24 21:35 UTC. FINAL: LIGHTHOUSE TOP 6 · MARKET 3 → winner LIGHTHOUSE TOP.** No votes arrived after 16:23 UTC; nothing posted.
 (dylanbeal072 voted again on NIGHT 1 17959103064299449 — not counted twice)
 (francesco_analfino voted again on NIGHT 1 18128912633315288 — not counted twice)
 

@@ -1,3 +1,9 @@
+## 2026-12-24 21:40 UTC — VOTE CLOSED
+- FINAL vote (EP.04/NIGHT 1): **LIGHTHOUSE TOP 6 · MARKET 3 → LIGHTHOUSE TOP wins.** state.json vote closed. Nothing posted.
+- Followers 62. NIGHT 1: 14 likes, 20 comments.
+- dark_wolfy36 wants "small versions of my towers" inside the healer's tower → Interiors. Tower exterior is on the preview, waits for owner's «выкладывай».
+- Tip: NIGHT 2 can open at the lighthouse top (the island chose it) — the NIGHT 1 report (25 Dec 14:15 UTC) decides the format.
+
 ## 2026-12-24 20:40 UTC
 - Followers 62. NIGHT 1: 14 likes, 18 comments. Vote unchanged: LIGHTHOUSE TOP 6 · MARKET 3 (closes 21:35 UTC).
 - she.s.martyy registered (TLI-0017, comment from own account, hash ok) → active, figure at door 17.

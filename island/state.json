@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:40Z",
+ "updated": "2026-12-24T21:40Z",
  "population": 62,
  "capacity": 100000,
  "vote": {
@@ -14,7 +14,10 @@
   "counts": {
    "LIGHTHOUSE TOP": 6,
    "MARKET": 3
-  }
+  },
+  "status": "closed",
+  "result": "LIGHTHOUSE TOP 6 · MARKET 3",
+  "winner": "LIGHTHOUSE TOP"
  },
  "jobs": [
   {
