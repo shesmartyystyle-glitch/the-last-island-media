@@ -1,3 +1,9 @@
+## 2026-12-24 22:40 UTC — day close
+- GAME VISITS (24 h, by device): ~9 phones from the Instagram app (owner excluded; +1 vs the first count, a new Samsung fr_CA), 8 other browsers, 2 from Facebook. Window mostly overlaps the previous row — a clean day-to-day comparison starts tomorrow.
+- Followers 62 (flat today). NIGHT 1: 14 likes, 22 comments; the comments are mostly dark_wolfy36's tower thread.
+- 1 reply (dark_wolfy36). Healer's tower + explorer stamps are on the preview, waiting for the owner's «выкладывай».
+- Tip: followers did not grow after NIGHT 1 — the light-style covers and a "you asked, we built" tower reel are the next lever.
+
 ## 2026-12-24 21:40 UTC — VOTE CLOSED
 - FINAL vote (EP.04/NIGHT 1): **LIGHTHOUSE TOP 6 · MARKET 3 → LIGHTHOUSE TOP wins.** state.json vote closed. Nothing posted.
 - Followers 62. NIGHT 1: 14 likes, 20 comments.
