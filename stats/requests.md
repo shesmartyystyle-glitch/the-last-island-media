@@ -32,3 +32,4 @@
 
 - 2026-12-24 matthew.roth_ (fisher): "I need a more secure lighthouse for fishing" — lighthouse top should guide the boats (NIGHT 1).
 - 2026-12-24 niels_de_knop (goldsmith): "We need a way to make gold" (NIGHT 1) — a gold source on the island.
+- 2026-12-24 · dark_wolfy36 (TLI-0012): «A second healer tower for me .🔥» (NIGHT 1 17919297000489004) — still no tower built.
