@@ -1,0 +1,113 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:C;src:url(cormorant-garamond-latin-600-normal.woff2)}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:I;src:url(inter-latin-500-normal.woff2)}
+@font-face{font-family:IB;src:url(inter-latin-600-normal.woff2)}
+html,body{margin:0;background:#080B10}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="outfit.js"></script>
+<script>
+// THE LAST ISLAND · NIGHT 1 — v2 graphics. Instagram safe zone: keep text between y 250 and 1480, x 60..930.
+const W = 1080, H = 1920, cv = document.getElementById('c'), x = cv.getContext('2d');
+const CH = [[["I", 0.081, 0.241], ["keep", 0.361, 0.481], ["the", 0.561, 0.601], ["light", 0.641, 0.881], ["here.", 0.961, 1.681]], [["The", 2.001, 2.081], ["rule", 2.161, 2.401], ["was", 2.481, 2.641], ["simple:", 2.721, 3.521]], [["60", 3.921, 4.241], ["citizens", 4.321, 4.801], ["before", 4.881, 5.121], ["the", 5.201, 5.281], ["storm\u2026", 5.361, 6.081]], [["or", 6.401, 6.481], ["the", 6.561, 6.601], ["lamp", 6.641, 6.961], ["goes", 7.041, 7.281], ["dark.", 7.441, 8.321]], [["You", 8.881, 8.961], ["made", 9.041, 9.201], ["it.", 9.281, 9.801]], [["Every", 10.161, 10.401], ["one", 10.561, 10.641], ["of", 10.721, 10.801], ["you", 10.881, 10.961]], [["has", 11.041, 11.121], ["a", 11.201, 11.281], ["door", 11.361, 11.601], ["on", 11.641, 11.681], ["this", 11.761, 11.921], ["island.", 12.001, 12.721]], [["The", 13.108, 13.121], ["healer", 13.201, 13.521], ["from", 13.601, 13.681], ["home", 13.761, 14.001], ["12", 14.081, 14.481]], [["asked", 14.641, 14.881], ["for", 14.961, 15.041], ["a", 15.081, 15.121], ["tower.", 15.201, 15.961]], [["The", 16.321, 16.401], ["island", 16.481, 16.801], ["heard", 16.881, 17.041], ["you.", 17.121, 17.681]], [["But", 18.223, 18.241], ["tonight\u2026", 18.361, 19.121]], [["the", 19.441, 19.521], ["lamp", 19.601, 19.841], ["went", 19.961, 20.081], ["out.", 20.161, 20.721]], [["For", 21.041, 21.121], ["a", 21.201, 21.281], ["second.", 21.481, 22.081]], [["Something", 22.481, 22.881], ["in", 22.961, 23.041], ["this", 23.161, 23.281], ["storm", 23.521, 23.761]], [["wants", 23.841, 24.161], ["the", 24.241, 24.281], ["light", 24.321, 24.561], ["out.", 24.641, 25.161]], [["So", 25.569, 25.601], ["you", 25.761, 25.841], ["decide", 25.921, 26.321]], [["what", 26.401, 26.481], ["we", 26.561, 26.641], ["build", 26.761, 26.881], ["first.", 26.961, 27.601]], [["The", 27.841, 27.921], ["lighthouse", 27.961, 28.401], ["top\u2026", 28.481, 28.921]], [["or", 29.121, 29.201], ["the", 29.241, 29.281], ["market.", 29.361, 30.161]], [["One", 30.481, 30.641], ["word.", 30.721, 31.281]]];
+const O = 2.7, V = v => O + v;
+const GOLD = '#D8B577', WHITE = '#F4F6F8', INK = '#080B10';
+const img = {}; const load = n => new Promise(r => { const i = new Image(); i.onload = () => { img[n] = i; r(); }; i.src = n + '.png'; });
+const keeper = OUT.outfitFor('LIGHTHOUSE KEEPER', 'a3f19c22');
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), ease = v => v * v * (3 - 2 * v), seg = (t, a, b) => ease(clamp((t - a) / (b - a)));
+const back = v => { const c = 1.6; v = clamp(v) - 1; return 1 + (c + 1) * v * v * v + c * v * v; };
+function hash(n) { n = (n ^ 61) ^ (n >>> 16); n = n + (n << 3); n = n ^ (n >>> 4); n = Math.imul(n, 0x27d4eb2d); n = n ^ (n >>> 15); return (n >>> 0) / 4294967296; }
+function bg(name, t0, t, z0, z1) { const k = clamp((t - t0) / 8), z = z0 + (z1 - z0) * k, i = img[name], w = W * z, h = H * z; x.drawImage(i, (W - w) / 2, (H - h) / 2, w, h); }
+function rain(t) { x.save(); x.strokeStyle = 'rgba(200,214,228,.24)'; x.lineWidth = 2.2;
+  for (let i = 0; i < 160; i++) { const sp = 1400 + hash(i * 7) * 900, px = hash(i) * (W + 300) - 150, py = ((hash(i * 3) * H + t * sp) % (H + 200)) - 100, l = 40 + hash(i * 11) * 50; x.beginPath(); x.moveTo(px, py); x.lineTo(px - l * 0.28, py + l); x.stroke(); } x.restore(); }
+function flash(t, at) { const d = t - at; if (d < 0 || d > 0.5) return; const a = d < 0.06 ? 0.85 : d < 0.12 ? 0.15 : d < 0.18 ? 0.6 : 0.6 * (1 - (d - 0.18) / 0.32); x.fillStyle = 'rgba(225,235,245,' + clamp(a) + ')'; x.fillRect(0, 0, W, H); }
+function shade() { // readable top & a soft vignette
+  let g = x.createLinearGradient(0, 0, 0, 900); g.addColorStop(0, 'rgba(8,11,16,.92)'); g.addColorStop(1, 'rgba(8,11,16,0)'); x.fillStyle = g; x.fillRect(0, 0, W, 900);
+  g = x.createLinearGradient(0, H, 0, 1050); g.addColorStop(0, 'rgba(8,11,16,.95)'); g.addColorStop(1, 'rgba(8,11,16,0)'); x.fillStyle = g; x.fillRect(0, 1050, W, H - 1050);
+  g = x.createRadialGradient(W / 2, H / 2, 500, W / 2, H / 2, 1250); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.55)'); x.fillStyle = g; x.fillRect(0, 0, W, H); }
+// one text drawer: strong outline + soft shadow, so every word reads on a phone
+function T(s, px, py, size, font, color, a = 1, opt = {}) { if (a <= 0.003) return; x.save(); x.globalAlpha = a; x.font = (opt.weight || '') + ' ' + size + 'px ' + font; x.textAlign = opt.align || 'center'; x.textBaseline = 'alphabetic';
+  if ('letterSpacing' in x) x.letterSpacing = (opt.ls || 0) + 'px';
+  if (opt.sc && opt.sc !== 1) { x.translate(px, py); x.scale(opt.sc, opt.sc); px = 0; py = 0; }
+  x.shadowColor = 'rgba(0,0,0,.75)'; x.shadowBlur = 26; x.shadowOffsetY = 4;
+  if (opt.stroke !== false) { x.lineJoin = 'round'; x.strokeStyle = 'rgba(8,11,16,.85)'; x.lineWidth = opt.sw || size * 0.12; x.strokeText(s, px, py); x.shadowBlur = 0; x.shadowOffsetY = 0; }
+  x.fillStyle = color; x.fillText(s, px, py); x.restore(); }
+function W_(s, size, font, weight, ls = 0) { x.save(); x.font = (weight || '') + ' ' + size + 'px ' + font; if ('letterSpacing' in x) x.letterSpacing = ls + 'px'; const m = x.measureText(s).width; x.restore(); return m; }
+function pill(label, cx, cy, a, color = GOLD) { if (a <= 0) return; x.save(); x.globalAlpha = a; x.font = '600 34px IB'; if ('letterSpacing' in x) x.letterSpacing = '5px'; const w = x.measureText(label).width + 56;
+  x.fillStyle = color; x.beginPath(); x.roundRect(cx - w / 2, cy - 34, w, 58, 29); x.fill(); x.fillStyle = INK; x.textAlign = 'center'; x.fillText(label, cx + 2, cy + 7); x.restore(); }
+// captions: one phrase at a time, the spoken word turns gold and pops
+function captions(t) {
+  const tt = t - O; let c = null; for (const ch of CH) { const s = ch[0][1] - 0.12, e = ch[ch.length - 1][2] + 0.25; if (tt >= s && tt <= e) { c = ch; break; } } if (!c) return;
+  const size = 70, font = 'IB', gap = W_(' ', size, font, '600'), maxW = 900, rows = [[]]; let rw = 0;
+  for (const wd of c) { const ww = W_(wd[0], size, font, '600'); if (rw + ww > maxW && rows[rows.length - 1].length) { rows.push([]); rw = 0; } rows[rows.length - 1].push([wd, ww]); rw += ww + gap; }
+  const y0 = 1330 - (rows.length - 1) * 44, a = seg(tt, c[0][1] - 0.12, c[0][1] + 0.02);
+  rows.forEach((r, ri) => { const tot = r.reduce((s, q) => s + q[1], 0) + gap * (r.length - 1); let px = W / 2 - tot / 2;
+    for (const [wd, ww] of r) { const on = tt >= wd[1] - 0.02, cur = tt >= wd[1] - 0.02 && tt <= wd[2] + 0.05, sc = cur ? 1 + 0.08 * (1 - seg(tt, wd[1], wd[1] + 0.18)) : 1;
+      T(wd[0], px + ww / 2, y0 + ri * 88, size, font, cur ? GOLD : WHITE, a * (on ? 1 : 0.42), { weight: '600', sc, sw: 10 }); px += ww + gap; } });
+}
+function keeperAt(t, xpos, base, s, moving, lampOn) {
+  x.save(); const lx = xpos + 3.2 * s, ly = base - 13 * s * 0.55, g = x.createRadialGradient(lx, ly, 4, lx, ly, 300);
+  g.addColorStop(0, 'rgba(255,210,122,' + (0.5 * lampOn) + ')'); g.addColorStop(1, 'rgba(255,210,122,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 30; OUT.drawCitizen(x, xpos, base, s, keeper, t, moving, 1, lampOn > 0.3); x.restore(); }
+function card(t, t0, t1) {
+  if (t < t0 || t > t1 + 0.3) return; const k = back(clamp((t - t0) / 0.45)), a = clamp((t - t0) / 0.2) * (1 - seg(t, t1, t1 + 0.3)), y0 = 330 + (1 - k) * 90, X0 = 90, CW = W - 180;
+  x.save(); x.globalAlpha = a; x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 40; x.shadowOffsetY = 12; x.fillStyle = 'rgba(250,250,252,.97)'; x.beginPath(); x.roundRect(X0, y0, CW, 300, 36); x.fill(); x.shadowColor = 'transparent';
+  const ag = x.createLinearGradient(X0 + 40, y0 + 40, X0 + 140, y0 + 140); ag.addColorStop(0, '#3f6f78'); ag.addColorStop(1, '#123C42'); x.fillStyle = ag; x.beginPath(); x.arc(X0 + 90, y0 + 95, 50, 0, 7); x.fill();
+  x.fillStyle = WHITE; x.font = '600 46px IB'; x.textAlign = 'center'; x.fillText('D', X0 + 90, y0 + 111);
+  x.textAlign = 'left'; x.fillStyle = INK; x.font = '600 44px IB'; x.fillText('dark_wolfy36', X0 + 165, y0 + 88);
+  x.fillStyle = '#6b7480'; x.font = '36px I'; x.fillText('home 12 · healer', X0 + 165, y0 + 136);
+  x.fillStyle = INK; x.font = '52px I'; x.fillText('Lets build my healer tower guys', X0 + 50, y0 + 240);
+  // heart
+  const hx = X0 + CW - 70, hy = y0 + 92; x.fillStyle = '#e0464b'; x.beginPath(); x.moveTo(hx, hy + 16); x.bezierCurveTo(hx - 34, hy - 8, hx - 18, hy - 34, hx, hy - 16); x.bezierCurveTo(hx + 18, hy - 34, hx + 34, hy - 8, hx, hy + 16); x.fill(); x.restore();
+}
+function stagger(arr, t0, t, y, size, lh, colorFn, aOut = 1) { arr.forEach((s, i) => { const k = clamp((t - t0 - i * 0.12) / 0.4); T(s, W / 2, y + i * lh + (1 - ease(k)) * 40, size, 'C', colorFn(i), ease(k) * aOut, { weight: '600', ls: 2, sw: size * 0.1 }); }); }
+function render(t) {
+  x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = INK; x.fillRect(0, 0, W, H);
+  const S2 = V(8.6), S3 = V(18.0), S4 = V(25.35), END = V(31.3) + 1.6;
+  if (t < S2) bg(t < O ? 'lh_a' : 'lh_b', t < O ? 0 : O, t, t < O ? 1.2 : 1.06, t < O ? 1.08 : 1.16);
+  else if (t < S3) bg('street', S2, t, 1.04, 1.14); else bg('lh_a', S3, t, 1.06, 1.18);
+  const off0 = V(19.6), off1 = V(21.9), dark = t > off0 && t < off1;
+  if (dark) { const d = t - off0, f = d < 0.5 ? (Math.floor(d * 14) % 2 ? 0.55 : 0.15) : 0.62; x.fillStyle = 'rgba(4,7,12,' + f + ')'; x.fillRect(0, 0, W, H); }
+  rain(t); shade();
+  // the keeper: walks in, stands left of centre above the captions
+  const kx = t < O ? -260 : t < O + 1.7 ? -160 + seg(t, O, O + 1.7) * 360 : 200;
+  if (t >= O && t < S4) keeperAt(t, kx, 1180, 40, t < O + 1.7, dark ? 0.15 : 1);
+  // HOOK 0–2.7
+  if (t < O + 0.3) { const out = 1 - seg(t, O - 0.2, O + 0.3);
+    pill('NIGHT 1', W / 2, 300, seg(t, 0.05, 0.3) * out);
+    stagger(['60 STRANGERS'], 0.1, t, 470, 128, 0, () => GOLD, out);
+    stagger(['live on an island', 'that isn\'t on any map.'], 0.35, t, 580, 84, 92, () => WHITE, out); }
+  // the count
+  if (t > S2 && t < V(13.0)) { const a = seg(t, S2, S2 + 0.4) * (1 - seg(t, V(12.7), V(13.0))), n = Math.round(54 + 6 * seg(t, V(8.9), V(10.2))), done = n >= 60;
+    T('CITIZENS: THIS MORNING → NOW', W / 2, 330, 40, 'IB', '#C5CCD3', a, { weight: '600', ls: 3, sw: 6 });
+    x.save(); if (done) { x.shadowColor = 'rgba(216,181,119,.8)'; x.shadowBlur = 60 * a; } T(String(n), W / 2, 680, 360, 'C', done ? GOLD : WHITE, a, { weight: '600', sc: done ? 1 + 0.06 * (1 - seg(t, V(10.2), V(10.6))) : 1, sw: 14 }); x.restore();
+    T('THE LIGHT STAYS ON', W / 2, 910, 72, 'C', WHITE, seg(t, V(10.2), V(10.6)) * a, { weight: '600', ls: 4 }); }
+  card(t, V(13.0), V(17.75));
+  if (t > S3 && t < S4) { const aO = 1 - seg(t, S4 - 0.35, S4); stagger(['BUT TONIGHT', 'THE LAMP', 'WENT OUT'], V(19.45), t, 400, 100, 108, i => i ? GOLD : WHITE, aO); }
+  // the vote
+  if (t > S4) { const a = seg(t, S4, S4 + 0.4); x.save(); x.globalAlpha = a * 0.62; x.fillStyle = INK; x.fillRect(0, 0, W, H); x.restore();
+    pill('YOU DECIDE', W / 2, 330, a);
+    T('What do we build first?', W / 2, 470, 64, 'C', WHITE, a, { weight: '600' });
+    const opt = (label, y, t0) => { const k = back(clamp((t - t0) / 0.45)), aa = clamp((t - t0) / 0.2); if (aa <= 0) return; x.save(); x.globalAlpha = aa; x.translate(W / 2, y + 95); x.scale(0.85 + 0.15 * k, 0.85 + 0.15 * k);
+      x.fillStyle = 'rgba(18,60,66,.72)'; x.strokeStyle = GOLD; x.lineWidth = 5; x.beginPath(); x.roundRect(-410, -95, 820, 190, 34); x.fill(); x.stroke(); x.restore();
+      T(label, W / 2, y + 124, 80, 'C', WHITE, aa, { weight: '600', ls: 2, stroke: false }); };
+    opt('LIGHTHOUSE TOP', 560, V(27.85)); T('or', W / 2, 860, 60, 'C', '#C5CCD3', seg(t, V(29.0), V(29.3)), { stroke: false }); opt('MARKET', 900, V(29.3));
+    T('Comment one word ↓', W / 2, 1250, 60, 'IB', GOLD, seg(t, V(30.4), V(30.8)), { weight: '600', sw: 8 });
+    T('THE LAST ISLAND', W / 2, 1420, 38, 'M', '#C5CCD3', seg(t, V(30.6), V(31.0)), { ls: 10, stroke: false }); }
+  if (t < S4) captions(t);
+  flash(t, 0.2); flash(t, V(19.55));
+  if (t < 0.2) { x.fillStyle = 'rgba(8,11,16,' + (1 - t / 0.2) + ')'; x.fillRect(0, 0, W, H); }
+  if (t > END - 0.5) { x.fillStyle = 'rgba(8,11,16,' + clamp((t - END + 0.5) / 0.5) + ')'; x.fillRect(0, 0, W, H); }
+}
+window.ready = Promise.all(['lh_a', 'lh_b', 'street'].map(load)).then(() => Promise.all(['600 70px IB', '52px I', '600 128px C', '38px M'].map(f => document.fonts.load(f)))).then(() => { render(0); return true; });
+window.render = render;
+function cover() { // the reel's own cover: centre 3:4 (y 240–1680) holds everything
+  x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = INK; x.fillRect(0, 0, W, H);
+  bg('lh_a', 0, 0, 1.12, 1.12); rain(1.3); shade(); keeperAt(0, 200, 1240, 40, false, 1);
+  T('THE LAST ISLAND', W / 2, 330, 40, 'C', WHITE, 1, { weight: '600', ls: 12, stroke: false }); pill('NIGHT 1', W / 2, 410, 1);
+  T('THE STORM', W / 2, 630, 140, 'C', WHITE, 1, { weight: '600', ls: 6, sw: 12 });
+  T('60 citizens. Will the', W / 2, 760, 66, 'C', '#C5CCD3', 1, { weight: '600' }); T('light stay on?', W / 2, 840, 66, 'C', GOLD, 1, { weight: '600' });
+}
+window.cover = cover;
+
+</script></body></html>
