@@ -28,3 +28,4 @@
 
 - 2026-12-24 · thechillywon (gunsmith, TLI-0018): wants a night stall at the market «wares that steady men's heart… weapons to face the dark» (EP.04 17891901165625395). Tied to MARKET vote.
 - 2026-12-24 · francesco_analfino (TLI-0014): «gotta do a home inspection» → wants to walk into home 14 (interior wish, EP.04 18506185012110690).
+- 2026-12-24 · dark_wolfy36 (TLI-0012, home 12): asks again «Lets build my healer tower guys» (EP.04 18066282566800190) — tower exterior/interior not built yet.

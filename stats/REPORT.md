@@ -1,3 +1,8 @@
+## 2026-12-24 12:40 UTC — hourly
+- Followers 58. 1 reply: dark_wolfy36 asks to build the healer's tower (home 12) — second time; logged in requests.
+- Vote: LIGHTHOUSE TOP 2 · MARKET 3 (closes 21:35 UTC). Insights still error 10.
+- Tip: dark_wolfy36 is the most active citizen; building the healer's tower next would be a visible payoff for comments.
+
 ## 2026-12-24 11:40 UTC — hourly
 - Followers 58 (+4 this hour); population updated. 1 reply: dylanbeal072 voted LIGHTHOUSE TOP.
 - Vote: LIGHTHOUSE TOP 2 · MARKET 3 (closes 21:35 UTC). Insights still error 10.
