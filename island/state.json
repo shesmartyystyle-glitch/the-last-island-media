@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T22:40Z",
-  "population": 52,
+  "updated": "2026-12-24T07:40Z",
+  "population": 53,
   "capacity": 100000,
   "vote": {
     "question": "NEXT VOTE",
@@ -13,7 +13,7 @@
     "media": "18021881147967318",
     "counts": {
       "LIGHTHOUSE TOP": 1,
-      "MARKET": 1
+      "MARKET": 3
     }
   },
   "jobs": [
@@ -30,8 +30,8 @@
     },
     {
       "job": "FISHER",
-      "name": null,
-      "home": 3
+      "name": "matthew.roth_",
+      "home": 6
     },
     {
       "job": "LIGHTHOUSE KEEPER",

@@ -18,7 +18,7 @@
 | francesco_analfino | LIGHTHOUSE KEEPER (with _zachhallam_) | EP.03 comment | YES (22 Dec 20:43 «HELL YEAH») |
 | _jackmeds_ | OCCULTIST RESEARCHER | EP.03 comment | asked |
 | roos_dc | WITCH | EP.03 comment | — |
-| matthew.roth_ | FISHER (JOIN) | EP.03 | name consent asked 2026-12-23 |
+| matthew.roth_ | FISHER (JOIN) | EP.03 | YES (24 Dec 00:22, «would love that») |
 | dylanbeal072 | DEACON (church) | EP.03 | YES (EP.03 reply «I'd like my name on the map hell yea») |
 | del.un08 | COUNCILLOR | reel 18022576787952884 | YES |
 | she.s.martyy | FLORIST | EP.03 comment | asked (22 Dec 20:05) |
@@ -32,3 +32,5 @@
 - GOLDSMITH workshop with @niels_de_knop (asked for his name on the map).
 - COUNCIL CHAMBER on the square (del.un08: «feel free to add it!»).
 - THE UNDERGROUND: 2 citizens asked to live there first (lowry_pattersonmusic, fallen290412) → shown as a count on the door tablet.
+
+- MARKET OWNER: vinikamoura asked first (EP.04 reply 18124852955091692, 24 Dec 04:16) — only if MARKET wins the vote; name consent not asked yet.

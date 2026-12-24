@@ -1,3 +1,8 @@
+## 2026-12-24 07:40 UTC — hourly
+- Followers 53 (+1); state.population 52 → 53. 6 replies on EP.04 overnight: thechillywon + _lewisflower (MARKET votes), matthew.roth_ (YES to name → fisher on the map), vinikamoura (asks to own the market), francesco_analfino (home inspection), dark_wolfy36.
+- Vote: LIGHTHOUSE TOP 1 · MARKET 3 (closes 24 Dec 21:35 UTC). Insights still error 10.
+- Tip: two people already want something at the market (owner + night stall) — if MARKET wins, build those first and say so in EP.05.
+
 ## 2026-12-23 22:40 UTC — hourly
 - Followers 52 (+1). 4 replies on EP.04: matthew.roth_ (fisher TLI-0006 confirmed, name consent asked), vinikamoura (MARKET), francesco_analfino (LIGHTHOUSE TOP), dark_wolfy36.
 - Vote: LIGHTHOUSE TOP 1 · MARKET 1 (closes 24 Dec 21:35 UTC). Insights still error 10.
