@@ -1,2 +1,2 @@
-date_utc,window_hours,instagram_app_devices,other_browser_devices,likely_owner_requests,facebook_visits,note
-2026-12-24,24,9,7,129,5,"by device (user agent): Instagram in-app devices with a real phone model; excludes our test robots (HeadlessChrome, curl, Playwright test phones), facebookexternalhit. Likely owner = iPhone16,2 it_IT (129 requests) — to be confirmed. Bio-link fbclid count (24) overcounts repeat taps."
+date_utc,window_hours,instagram_app_devices,other_browser_devices,owner_requests,facebook_visits,note
+2026-12-24,24,8,7,129,5,"by device (user agent), owner phone excluded (Instagram iPhone16,2 it_IT, confirmed by owner 24 Dec). Excludes test robots (HeadlessChrome, curl, Playwright test phones), facebookexternalhit. other_browser_devices may still include owner devices (e.g. Mac)."
