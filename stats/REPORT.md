@@ -1,3 +1,8 @@
+## 2026-12-24 17:40 UTC — hourly
+- Followers 62 (+1). NIGHT 1 at 3.5 h: 9 likes, 14 comments. she.s.martyy asked for the game → pointed to link in bio.
+- Vote unchanged: LIGHTHOUSE TOP 6 · MARKET 3 (closes 21:35 UTC).
+- Tip: people still ask where the game is — a pinned 'how to play' line in each caption helps.
+
 ## 2026-12-24 16:40 UTC — hourly
 - Followers 61. NIGHT 1 at 2.5 h: 9 likes, 12 comments. New vote matthew.roth_ LT; dylanbeal072 repeat not counted.
 - Vote: LIGHTHOUSE TOP 6 · MARKET 3 (closes 21:35 UTC).
