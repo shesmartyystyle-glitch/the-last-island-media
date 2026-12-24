@@ -1,3 +1,8 @@
+## 2026-12-24 16:40 UTC — hourly
+- Followers 61. NIGHT 1 at 2.5 h: 9 likes, 12 comments. New vote matthew.roth_ LT; dylanbeal072 repeat not counted.
+- Vote: LIGHTHOUSE TOP 6 · MARKET 3 (closes 21:35 UTC).
+- Tip: voters give reasons tied to their jobs (fisher → safer light) — use that in the reveal.
+
 ## 2026-12-24 15:40 UTC — hourly
 - Followers 61. NIGHT 1 at 1.5 h: 7 likes, 8 comments (incl. ours). 1 reply: del.un08 voted LIGHTHOUSE TOP.
 - Vote: LIGHTHOUSE TOP 5 · MARKET 3 (closes 21:35 UTC).

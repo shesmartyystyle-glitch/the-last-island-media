@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:40Z",
+  "updated": "2026-12-24T16:40Z",
   "population": 61,
   "capacity": 100000,
   "vote": {
@@ -12,7 +12,7 @@
     "closes": "2026-12-24T21:35:00Z",
     "media": "18021881147967318",
     "counts": {
-      "LIGHTHOUSE TOP": 5,
+      "LIGHTHOUSE TOP": 6,
       "MARKET": 3
     }
   },
