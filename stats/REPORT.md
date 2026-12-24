@@ -1,3 +1,8 @@
+## 2026-12-24 13:40 UTC — hourly
+- Followers 60 — THE STORM threshold reached (milestones untouched; owner decides the post). No new comments.
+- Vote: LIGHTHOUSE TOP 2 · MARKET 3 (closes 21:35 UTC). Insights still error 10.
+- Tip: a STORM story today, with a poll sticker, is the best activity lever right now.
+
 ## 2026-12-24 12:40 UTC — hourly
 - Followers 58. 1 reply: dark_wolfy36 asks to build the healer's tower (home 12) — second time; logged in requests.
 - Vote: LIGHTHOUSE TOP 2 · MARKET 3 (closes 21:35 UTC). Insights still error 10.
