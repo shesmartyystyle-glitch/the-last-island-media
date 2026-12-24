@@ -1,3 +1,8 @@
+## 2026-12-24 15:40 UTC — hourly
+- Followers 61. NIGHT 1 at 1.5 h: 7 likes, 8 comments (incl. ours). 1 reply: del.un08 voted LIGHTHOUSE TOP.
+- Vote: LIGHTHOUSE TOP 5 · MARKET 3 (closes 21:35 UTC).
+- Tip: NIGHT 1 already beats EP.04's comment pace from viewers; keep the on-screen vote in NIGHT 2.
+
 ## 2026-12-24 14:40 UTC — hourly
 - Followers 61. NIGHT 1 (30 min): 4 likes, 4 comments (3 votes, all LIGHTHOUSE TOP; francesco's repeat not counted).
 - Vote now LIGHTHOUSE TOP 4 · MARKET 3 — the lead flipped after NIGHT 1. Closes 21:35 UTC.
