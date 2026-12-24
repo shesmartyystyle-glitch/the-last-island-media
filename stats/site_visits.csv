@@ -1,0 +1,2 @@
+date_utc,window_hours,bio_link_visitors,bio_link_opened_more,instagram_other_requests,facebook_visits,note
+2026-12-24,24,24,8,31,5,first count by hand (24 Dec 19:55 UTC): visitors = distinct fbclid _aem_ suffix with utm_content=link_in_bio; opened_more = referrer count >= 16 (loaded map/3D)
