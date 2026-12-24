@@ -1,3 +1,7 @@
+## 2026-12-24 08:40 UTC — hourly
+- Followers 53, no new comments. Vote LIGHTHOUSE TOP 1 · MARKET 3 (closes 21:35 UTC). Insights still error 10.
+- Tip: the vote has 13 h left; a reminder about the market (owner + night stall wishes) could bring the last votes.
+
 ## 2026-12-24 07:40 UTC — hourly
 - Followers 53 (+1); state.population 52 → 53. 6 replies on EP.04 overnight: thechillywon + _lewisflower (MARKET votes), matthew.roth_ (YES to name → fisher on the map), vinikamoura (asks to own the market), francesco_analfino (home inspection), dark_wolfy36.
 - Vote: LIGHTHOUSE TOP 1 · MARKET 3 (closes 24 Dec 21:35 UTC). Insights still error 10.
