@@ -1,3 +1,7 @@
+## 2026-12-24 09:40 UTC — hourly
+- Followers 53, no new comments. Vote LIGHTHOUSE TOP 1 · MARKET 3 (closes 21:35 UTC). Insights still error 10 (owner is re-granting in Meta).
+- Tip: mornings in Europe are quiet; the US evening brings most comments.
+
 ## 2026-12-24 08:40 UTC — hourly
 - Followers 53, no new comments. Vote LIGHTHOUSE TOP 1 · MARKET 3 (closes 21:35 UTC). Insights still error 10.
 - Tip: the vote has 13 h left; a reminder about the market (owner + night stall wishes) could bring the last votes.
