@@ -1,3 +1,7 @@
+## 2026-12-25 ~15:05 UTC: air fryer reel PUBLISHED
+- YOU ASKED · «He asked for an AIR FRYER?»: media 18119643137125778. Repeat QA right before publishing: md5 of the uploaded file matched QA.md, 1080×1920 H.264/AAC 30 fps 20.5 s, −16.6 LUFS. The 14:20 reminder fired but never reached the session, so it went out ~45 min late.
+- Add 18119643137125778 to the hourly comment scan.
+
 ## 2026-12-25 14:15 UTC: NIGHT 1 after 24 h
 - 15 likes, 38 comments (about 19 from 10 viewers, the rest our replies). Followers 60 → 62.
 - Same age: EP.04 had 21 likes / 27 comments and 51 → 60 followers. EP.03 had 37 / 71 (vote + joins). Insights still error 10.

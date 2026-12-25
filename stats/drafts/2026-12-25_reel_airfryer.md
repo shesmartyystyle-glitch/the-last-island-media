@@ -1,5 +1,5 @@
 # Reel draft · YOU ASKED · "The air fryer" (lighthouse top)
-Status: RE-RENDERED 25 Dec ~12:00 UTC with detailed props (owner asked for better-looking equipment); first render (owner OK to show his comment + username). Video WORLD_ENGINE/out/reels/reel_airfryer.mp4 (20.5 s, 1080×1920, H.264/AAC 30 fps, −16.6 LUFS, peak −1.2 dBFS, no silence/black), cover cover_airfryer.jpg (brightness 116, grid 118). QA §7: 14 frames checked, overlaps fixed. No voice, no credits spent. Waits for «публикуй».
+Status: PUBLISHED 25 Dec (media 18119643137125778) after repeat QA. Previously RE-RENDERED 25 Dec ~12:00 UTC with detailed props (owner asked for better-looking equipment); first render (owner OK to show his comment + username). Video WORLD_ENGINE/out/reels/reel_airfryer.mp4 (20.5 s, 1080×1920, H.264/AAC 30 fps, −16.6 LUFS, peak −1.2 dBFS, no silence/black), cover cover_airfryer.jpg (brightness 116, grid 118). QA §7: 14 frames checked, overlaps fixed. No voice, no credits spent. Waits for «публикуй».
 
 Real source: _zachhallam_ (lighthouse keeper, name consent YES), NIGHT 1 thread, 25 Dec:
 «Aggiorna la torre» → «Spare parts storage, hurricane proofing infrastructure. Maybe even a backup generator??» → «and an air fryer».
