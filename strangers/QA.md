@@ -13,3 +13,4 @@ Publish as a TRIAL REEL (shown to non-followers): the API cannot set this; the o
 ## 2026-12-25 ~21:45 UTC · repeat check + trial attempt
 Repeat QA on the raw download: md5 video c736feb3… / cover 681c98b0… = repo files; 1080×1920 30 fps 15.7 s; −17.0 LUFS; no black — PASS.
 Trial reel via API (trial_params MANUAL) refused: error 10/2207081 «The Instagram account does not meet the trial reel follower requirement to create trial reels». Trial reels are not available to this account yet (62 followers), in the app too. Nothing was published. Waits for the owner: publish as a normal reel?
+Owner 25 Dec ~21:50 UTC: «Не сейчас» — not published; keep ready in strangers/, re-run the repeat check before any later publish.
