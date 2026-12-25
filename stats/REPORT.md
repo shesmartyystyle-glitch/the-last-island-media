@@ -1,3 +1,8 @@
+## 2026-12-25 16:40 UTC: hourly
+- Followers 62. Air fryer reel: 9 likes, 4 comments. NIGHT 1 unchanged (15 / 37).
+- dark_wolfy36 joked «A healer tower in the lighthouse»: replied and pointed them to the new tower interior (public). This also answers the older open item to tell them about the inside.
+- NIGHT 2 reel ready in night02/ with QA, waiting for the owner's «публикуй».
+
 ## 2026-12-25 15:40 UTC: hourly
 - Followers 62. Air fryer reel after 1 h: 8 likes, 2 comments. NIGHT 1 now has 37 comments (one was removed by its author).
 - matthew.roth_ asked for a dock and a fish market by the harbour: replied, recorded in requests.md. The market now has three real requests.
