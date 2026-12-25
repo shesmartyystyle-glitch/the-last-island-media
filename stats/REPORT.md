@@ -1,3 +1,7 @@
+## 2026-12-25 18:33 UTC: NIGHT 2 published
+- NIGHT 2 «The healer's tower» Reel 18158220073555921 (https://www.instagram.com/reel/DhYbcj9pgVh/), 18:32:50 UTC, after the owner's «Публикуй» and a repeat QA on the exact file (md5 match).
+- Hook for strangers in the first 2 s (green hatch, «Nobody knows what's up there.»); question «What's behind the green light?». Watch reach vs NIGHT 1 (148) in Business Suite.
+
 ## 2026-12-25 17:40 UTC: hourly
 - Followers 62. Air fryer reel: 10 likes, 8 comments (most comments of any post today).
 - _jackmeds_ (occultist) wants caves and villagers to question; then asked the healer for specimens, and dark_wolfy36 answered in character. Two citizens role-playing with each other for the first time. Replied to both of jack's comments (one addressed to us).
