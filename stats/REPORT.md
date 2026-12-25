@@ -1,3 +1,10 @@
+## 2026-12-25 14:15 UTC: NIGHT 1 after 24 h
+- 15 likes, 38 comments (about 19 from 10 viewers, the rest our replies). Followers 60 → 62.
+- Same age: EP.04 had 21 likes / 27 comments and 51 → 60 followers. EP.03 had 37 / 71 (vote + joins). Insights still error 10.
+- Worked: the vote (LIGHTHOUSE TOP 6 · MARKET 3), a real wishlist from _zachhallam_ → built the same day → bug report → fix → praise.
+- Didn't: likes and new followers are lower than the EP format; comments come from the same ~10 regulars.
+- NIGHT 2 options: A Market at night (thechillywon stall, the losing side gets its turn), B Healer's tower interior for dark_wolfy36 (asked 3×), C «Below»: an underground mystery with no date.
+
 ## 2026-12-25 13:40 UTC — hourly
 - Followers 62. NIGHT 1: 15 likes, 37 comments (incl. our replies).
 - _zachhallam_ reached the lighthouse top after the street fix and loves the air fryer: replied, asked what to cook next.
