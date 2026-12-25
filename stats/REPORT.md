@@ -1,3 +1,9 @@
+## 2026-12-25 09:40 UTC — hourly
+- Followers 62. NIGHT 1: 15 likes, 31 comments (+3, all from _zachhallam_ thread).
+- Answered 1 (addressed to us): _zachhallam_'s keeper wishlist (2 comments, one reply). No other new comments.
+- The wishlist is built as THE LIGHTHOUSE TOP on the preview; once public, tell him in the same thread.
+- Tip: a Reel "you asked for an air fryer in a lighthouse — so we built it" is a strong next candidate (real request, funny, shows comments shape the island).
+
 ## 2026-12-25 08:40 UTC (hourly)
 - No new comments. Followers 62 (=population). NIGHT 1: 15 likes, 28 comments. New rule active: reply only to the most interesting comment + those addressed to us.
 

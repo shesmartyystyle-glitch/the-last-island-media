@@ -36,3 +36,5 @@
   - 2026-12-24 21:20 UTC: healer's tower BUILT (exterior, woods clearing) — on the private preview, public after owner's «выкладывай». Interior still to build.
 - Interiors · 2026-12-24 · dark_wolfy36 (TLI-0012), healer's tower: «small versions of my towers» (NIGHT 1 18120912356020940).
 - 2026-12-25 · _zachhallam_ (lighthouse keeper): «Upgrade the tower» (NIGHT 1 18111084796994502) — lighthouse top won the vote; asked what he'd want up there.
+
+- 2026-12-25 _zachhallam_ (lighthouse keeper): spare-parts storage, hurricane-proof infrastructure, backup generator, an air fryer → BUILT as THE LIGHTHOUSE TOP (preview 25 Dec, waits for owner's «выкладывай» to go public).
