@@ -1,3 +1,6 @@
+## 2026-12-25 ~22:00 UTC: new rhythm
+- Owner approved: 3–4 Reels a week, max 1 a day, alternate story (EP/NIGHT) and YOU ASKED · WE BUILT; no explainer reels; daily stories. Written into PLAYBOOK §3. Review ~1 Jan with Business Suite reach.
+
 ## 2026-12-25 20:40 UTC: hourly
 - NIGHT 2: 6 likes, 7 comments after 2 h. dark_wolfy36 answered the reel's open question: upstairs is «my observation room… LED lights… bones on the ceiling». Replied; recorded in requests.md as the brief for the top floor.
 - Tip: building her observation room and showing it is the natural NIGHT 3 / YOU ASKED, a closed loop from question to answer to build.
