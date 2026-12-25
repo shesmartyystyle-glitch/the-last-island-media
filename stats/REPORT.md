@@ -1,3 +1,9 @@
+## 2026-12-25 13:40 UTC — hourly
+- Followers 62. NIGHT 1: 15 likes, 37 comments (incl. our replies).
+- _zachhallam_ reached the lighthouse top after the street fix and loves the air fryer: replied, asked what to cook next.
+- Air fryer reel scheduled 14:20 UTC after a repeat QA check. Insights still error 10.
+- Tip: a fix reported back to the player within an hour turned a bug report into praise; keep doing it.
+
 ## 2026-12-25 12:40 UTC — hourly
 - Followers 62. NIGHT 1: 15 likes, 33 comments.
 - BUG REPORT from _zachhallam_: walking down THE STREET toward the lighthouse ends at an invisible wall (the street had no path to the lighthouse; it was only reachable via Old Town or the map). Replied with the MAP workaround. Fix built: a «← THE LIGHTHOUSE» exit at the end of the street (preview first, public after owner's «выкладывай»).
