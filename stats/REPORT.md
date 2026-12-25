@@ -1,3 +1,8 @@
+## 2026-12-25 12:40 UTC — hourly
+- Followers 62. NIGHT 1: 15 likes, 33 comments.
+- BUG REPORT from _zachhallam_: walking down THE STREET toward the lighthouse ends at an invisible wall (the street had no path to the lighthouse; it was only reachable via Old Town or the map). Replied with the MAP workaround. Fix built: a «← THE LIGHTHOUSE» exit at the end of the street (preview first, public after owner's «выкладывай»).
+- Tip: players walk toward what they can see. Every landmark visible from a place should be reachable from it.
+
 ## 2026-12-25 11:40 UTC — hourly
 - Followers 62. NIGHT 1: 15 likes, 32 comments (+1 = our reply to _zachhallam_ that the lighthouse top is public). No new viewer comments, no replies.
 - Tip: the air-fryer YOU ASKED reel is rendered and QA'd; posting it after 14:15 UTC keeps the one-day gap after NIGHT 1.
