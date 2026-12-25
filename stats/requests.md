@@ -35,3 +35,4 @@
 - 2026-12-24 · dark_wolfy36 (TLI-0012): «A second healer tower for me .🔥» (NIGHT 1 17919297000489004) — still no tower built.
   - 2026-12-24 21:20 UTC: healer's tower BUILT (exterior, woods clearing) — on the private preview, public after owner's «выкладывай». Interior still to build.
 - Interiors · 2026-12-24 · dark_wolfy36 (TLI-0012), healer's tower: «small versions of my towers» (NIGHT 1 18120912356020940).
+- 2026-12-25 · _zachhallam_ (lighthouse keeper): «Upgrade the tower» (NIGHT 1 18111084796994502) — lighthouse top won the vote; asked what he'd want up there.

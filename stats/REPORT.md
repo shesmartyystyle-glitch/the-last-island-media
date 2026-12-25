@@ -1,3 +1,9 @@
+## 2026-12-25 07:40 UTC (hourly)
+- Followers 62 (=population). NIGHT 1: 15 likes, 28 comments.
+- Replies: _zachhallam_ «Upgrade the tower» (lighthouse top fits the vote winner), _jackmeds_ «researching some things». matthew.roth_ ↔ so_razor23 banter not answered (not to us).
+- Healer's tower + explorer stamps + keeper's first steps are now PUBLIC (24 Dec ~23:50 UTC).
+- Tips: lighthouse top = natural NIGHT 2 place (vote winner + keeper asking); tell dark_wolfy36 his tower is live once the owner agrees.
+
 ## 2026-12-24 22:40 UTC — day close
 - GAME VISITS (24 h, by device): ~9 phones from the Instagram app (owner excluded; +1 vs the first count, a new Samsung fr_CA), 8 other browsers, 2 from Facebook. Window mostly overlaps the previous row — a clean day-to-day comparison starts tomorrow.
 - Followers 62 (flat today). NIGHT 1: 14 likes, 22 comments; the comments are mostly dark_wolfy36's tower thread.
