@@ -39,3 +39,5 @@
 
 - 2026-12-25 _zachhallam_ (lighthouse keeper): spare-parts storage, hurricane-proof infrastructure, backup generator, an air fryer → BUILT as THE LIGHTHOUSE TOP — PUBLIC 25 Dec (deploy 6b2e4972720e849ced89ee33), told him in the thread.
 - 2026-12-25 · matthew.roth_ (fisher): «we need a dock and possibly processing plant or market for the fish. Has to get to the people somehow» (air fryer reel 18150784639596794). Ties to the MARKET (lost the vote 3–6) and thechillywon's night stall.
+- 2026-12-25 · _jackmeds_ (occultist): «if there are any caves i'd like to explore or speak to the other villagers for any info» (18124148639279138). Wants caves (→ THE UNDERGROUND at 200) and villagers to talk to.
+- 2026-12-25 · _jackmeds_ ↔ dark_wolfy36 role-play: jack asks the healer for «specimens or carcass … for magic occult stuff»; healer: «I do and I agree to give you some... but, I have to be there for using them.» First player-to-player story between citizens.

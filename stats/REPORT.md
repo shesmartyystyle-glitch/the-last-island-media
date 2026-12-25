@@ -1,3 +1,8 @@
+## 2026-12-25 17:40 UTC: hourly
+- Followers 62. Air fryer reel: 10 likes, 8 comments (most comments of any post today).
+- _jackmeds_ (occultist) wants caves and villagers to question; then asked the healer for specimens, and dark_wolfy36 answered in character. Two citizens role-playing with each other for the first time. Replied to both of jack's comments (one addressed to us).
+- Tip: this role-play is material for a future reel (the occultist and the healer), only with both people's OK.
+
 ## 2026-12-25 16:40 UTC: hourly
 - Followers 62. Air fryer reel: 9 likes, 4 comments. NIGHT 1 unchanged (15 / 37).
 - dark_wolfy36 joked «A healer tower in the lighthouse»: replied and pointed them to the new tower interior (public). This also answers the older open item to tell them about the inside.
