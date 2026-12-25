@@ -1,3 +1,8 @@
+## 2026-12-25 22:40 UTC (23:40 Rome): hourly + daily game visits
+- No new viewer comments. Followers 63. NIGHT 2: 8 likes, 8 comments.
+- Game visits, last 24 h: ~6 Instagram phones (owner excluded) and ~6 other browsers, vs 9 and 8 the day before. Fewer visitors, but the British iPhone made 33 requests (long walk). No Facebook visits.
+- Tip: the link in bio is the only way in; a reel that ends on «walk in, link in bio» with a concrete thing to find (the healer's jars, the air fryer) gives a reason to tap.
+
 ## 2026-12-25 21:40 UTC: hourly
 - No new viewer comments. Followers 62 → 63 (state.json population updated). NIGHT 2: 7 likes, 8 comments. NIGHT 1: 17 likes.
 
