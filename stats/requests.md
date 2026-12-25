@@ -38,3 +38,4 @@
 - 2026-12-25 · _zachhallam_ (lighthouse keeper): «Upgrade the tower» (NIGHT 1 18111084796994502) — lighthouse top won the vote; asked what he'd want up there.
 
 - 2026-12-25 _zachhallam_ (lighthouse keeper): spare-parts storage, hurricane-proof infrastructure, backup generator, an air fryer → BUILT as THE LIGHTHOUSE TOP — PUBLIC 25 Dec (deploy 6b2e4972720e849ced89ee33), told him in the thread.
+- 2026-12-25 · matthew.roth_ (fisher): «we need a dock and possibly processing plant or market for the fish. Has to get to the people somehow» (air fryer reel 18150784639596794). Ties to the MARKET (lost the vote 3–6) and thechillywon's night stall.
