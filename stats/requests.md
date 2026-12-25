@@ -43,3 +43,4 @@
 - 2026-12-25 · _jackmeds_ ↔ dark_wolfy36 role-play: jack asks the healer for «specimens or carcass … for magic occult stuff»; healer: «I do and I agree to give you some... but, I have to be there for using them.» First player-to-player story between citizens.
 - 2026-12-25 · dark_wolfy36 (healer, she/her, corrected on 25 Dec): «Mores towers!!!», «And small ones too», «I need more tower». francesco_analfino (keeper): «build that tower on top of the lighthouse».
 - 2026-12-25 · _jackmeds_ asks to look at the green light; dark_wolfy36: «sure. Its probably my LED lights tho» (role-play continues on NIGHT 2).
+- 2026-12-25 · dark_wolfy36 answers NIGHT 2's question (what's up the ladder): «my observation room. To watch over other towers. With LED lights. And lots of bones on the ceiling. Don't ask where they're from» (17892854274485453). → Candidate for the tower's top floor.

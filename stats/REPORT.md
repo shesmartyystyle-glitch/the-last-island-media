@@ -1,3 +1,7 @@
+## 2026-12-25 20:40 UTC: hourly
+- NIGHT 2: 6 likes, 7 comments after 2 h. dark_wolfy36 answered the reel's open question: upstairs is «my observation room… LED lights… bones on the ceiling». Replied; recorded in requests.md as the brief for the top floor.
+- Tip: building her observation room and showing it is the natural NIGHT 3 / YOU ASKED, a closed loop from question to answer to build.
+
 ## 2026-12-25 19:40 UTC: hourly
 - NIGHT 2 after ~1 h: 6 likes, 5 comments (NIGHT 1 had 15 likes after 24 h). dark_wolfy36 saw her tower: «I got it. My tower.», asks for more and small towers. _jackmeds_ and dark_wolfy36 role-play about the green light.
 - francesco_analfino (keeper, addressed to us): put a tower on top of the lighthouse. Replied to him and to dark_wolfy36; 5 other comments read only (banter/same person).
