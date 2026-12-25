@@ -1,5 +1,5 @@
-## 2026-12-25 ~15:05 UTC: air fryer reel PUBLISHED
-- YOU ASKED · «He asked for an AIR FRYER?»: media 18119643137125778. Repeat QA right before publishing: md5 of the uploaded file matched QA.md, 1080×1920 H.264/AAC 30 fps 20.5 s, −16.6 LUFS. The 14:20 reminder fired but never reached the session, so it went out ~45 min late.
+## 2026-12-25 14:27 UTC: air fryer reel PUBLISHED
+- YOU ASKED · «He asked for an AIR FRYER?»: media 18119643137125778. Repeat QA right before publishing: md5 of the uploaded file matched QA.md, 1080×1920 H.264/AAC 30 fps 20.5 s, −16.6 LUFS. Published 14:27 UTC (the 14:20 reminder did not reach the session; done by hand 7 min later).
 - Add 18119643137125778 to the hourly comment scan.
 
 ## 2026-12-25 14:15 UTC: NIGHT 1 after 24 h
