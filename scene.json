@@ -1,0 +1,1028 @@
+{
+ "id": "last-island-ep03",
+ "world": "last-island",
+ "title": "THE LAST ISLAND · EP.03 YOUR JOBS BEGIN",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 27.5,
+ "seed": 4242,
+ "state": {
+  "population": 38,
+  "capacity": 100000,
+  "citizenLabel": "CITIZENS"
+ },
+ "tracks": {
+  "camX": [
+   [
+    0,
+    -152
+   ],
+   [
+    3.85,
+    -150,
+    "sine"
+   ],
+   [
+    3.9,
+    150
+   ],
+   [
+    9.85,
+    160,
+    "sine"
+   ],
+   [
+    9.9,
+    -40
+   ],
+   [
+    14.15,
+    -30,
+    "sine"
+   ],
+   [
+    14.2,
+    268
+   ],
+   [
+    17,
+    250,
+    "sine"
+   ],
+   [
+    19.35,
+    120,
+    "sine"
+   ],
+   [
+    19.4,
+    -90
+   ],
+   [
+    22.85,
+    -70,
+    "sine"
+   ],
+   [
+    22.9,
+    196
+   ],
+   [
+    24.4,
+    204,
+    "sine"
+   ],
+   [
+    27.45,
+    -150
+   ],
+   [
+    27.5,
+    -152
+   ]
+  ],
+  "camY": [
+   [
+    0,
+    -140
+   ],
+   [
+    3.85,
+    -130,
+    "sine"
+   ],
+   [
+    3.9,
+    -318
+   ],
+   [
+    9.85,
+    -316,
+    "sine"
+   ],
+   [
+    9.9,
+    -286
+   ],
+   [
+    14.15,
+    -288,
+    "sine"
+   ],
+   [
+    14.2,
+    -345
+   ],
+   [
+    17,
+    -340,
+    "sine"
+   ],
+   [
+    19.35,
+    -318,
+    "sine"
+   ],
+   [
+    19.4,
+    -380
+   ],
+   [
+    22.85,
+    -400,
+    "sine"
+   ],
+   [
+    22.9,
+    -715
+   ],
+   [
+    24.4,
+    -725,
+    "sine"
+   ],
+   [
+    27.45,
+    -140
+   ],
+   [
+    27.5,
+    -140
+   ]
+  ],
+  "zoom": [
+   [
+    0,
+    2.35
+   ],
+   [
+    3.85,
+    2.6,
+    "sine"
+   ],
+   [
+    3.9,
+    3.7
+   ],
+   [
+    9.85,
+    4.1,
+    "sine"
+   ],
+   [
+    9.9,
+    2.3
+   ],
+   [
+    14.15,
+    2.45,
+    "sine"
+   ],
+   [
+    14.2,
+    3
+   ],
+   [
+    17,
+    2.8,
+    "sine"
+   ],
+   [
+    19.35,
+    2,
+    "sine"
+   ],
+   [
+    19.4,
+    1.3
+   ],
+   [
+    22.85,
+    1.38,
+    "sine"
+   ],
+   [
+    22.9,
+    2.6
+   ],
+   [
+    24.4,
+    3,
+    "sine"
+   ],
+   [
+    27.45,
+    2.35
+   ],
+   [
+    27.5,
+    2.35
+   ]
+  ],
+  "veil": [
+   [
+    0,
+    0.12
+   ],
+   [
+    3.9,
+    0
+   ]
+  ],
+  "fog": [
+   [
+    0,
+    0.6
+   ],
+   [
+    3.9,
+    0.35
+   ],
+   [
+    14.2,
+    0.3
+   ],
+   [
+    19.4,
+    0.45
+   ],
+   [
+    24.4,
+    0.55
+   ]
+  ],
+  "rain": [
+   [
+    0,
+    0.8
+   ],
+   [
+    10,
+    0.65
+   ],
+   [
+    19.4,
+    0.85
+   ]
+  ],
+  "lighthouse": [
+   [
+    0,
+    1
+   ]
+  ],
+  "house": [
+   [
+    0,
+    1
+   ]
+  ],
+  "heroScale": [
+   [
+    0,
+    0.78
+   ]
+  ],
+  "signal": [
+   [
+    0,
+    1
+   ],
+   [
+    22.9,
+    1
+   ],
+   [
+    23,
+    0.1
+   ],
+   [
+    23.25,
+    1.4
+   ],
+   [
+    23.45,
+    0.1
+   ],
+   [
+    23.7,
+    1.4
+   ],
+   [
+    23.95,
+    0.15
+   ],
+   [
+    24.3,
+    1
+   ]
+  ],
+  "rings": [
+   [
+    0,
+    0.4
+   ],
+   [
+    22.9,
+    0.4
+   ],
+   [
+    23.25,
+    1.2
+   ],
+   [
+    24.3,
+    0.9
+   ]
+  ],
+  "rwin": [
+   [
+    0,
+    0
+   ],
+   [
+    23.1,
+    0
+   ],
+   [
+    23.4,
+    1,
+    "out"
+   ],
+   [
+    24.3,
+    1
+   ]
+  ],
+  "woodsBuild": [
+   [
+    0,
+    1
+   ]
+  ],
+  "woods": [
+   [
+    0,
+    1
+   ]
+  ],
+  "pond": [
+   [
+    0,
+    0
+   ],
+   [
+    7.1,
+    0
+   ],
+   [
+    9,
+    1,
+    "out"
+   ]
+  ],
+  "citizens": [
+   [
+    0,
+    1
+   ]
+  ],
+  "woodsHomes": [
+   [
+    0,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    18.4,
+    1,
+    "linear"
+   ]
+  ],
+  "reqBoat": [
+   [
+    0,
+    1
+   ]
+  ],
+  "reqChurch": [
+   [
+    0,
+    1
+   ]
+  ],
+  "reqMansion": [
+   [
+    0,
+    1
+   ]
+  ],
+  "shake": [
+   [
+    0,
+    0.15
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    23.2,
+    0
+   ],
+   [
+    23.3,
+    0.3
+   ],
+   [
+    23.9,
+    0
+   ]
+  ],
+  "fade": [
+   [
+    0,
+    0
+   ],
+   [
+    23.9,
+    0
+   ],
+   [
+    24.4,
+    1
+   ],
+   [
+    27,
+    1
+   ],
+   [
+    27.5,
+    0,
+    "sine"
+   ]
+  ],
+  "bloom": [
+   [
+    0,
+    0.5
+   ]
+  ]
+ },
+ "events": [
+  {
+   "t": 1,
+   "type": "lightning",
+   "strength": 0.4
+  }
+ ],
+ "captions": [
+  {
+   "start": 0,
+   "end": 0.85,
+   "lines": [
+    [
+     {
+      "word": "You",
+      "start": 0.21,
+      "end": 0.37
+     },
+     {
+      "word": "voted.",
+      "start": 0.37,
+      "end": 0.76
+     }
+    ]
+   ]
+  },
+  {
+   "start": 0.85,
+   "end": 3.0700000000000003,
+   "lines": [
+    [
+     {
+      "word": "It",
+      "start": 0.85,
+      "end": 0.94
+     },
+     {
+      "word": "was",
+      "start": 0.94,
+      "end": 1.18
+     },
+     {
+      "word": "a",
+      "start": 1.18,
+      "end": 1.28
+     },
+     {
+      "word": "tie:",
+      "start": 1.28,
+      "end": 1.6
+     }
+    ],
+    [
+     {
+      "word": "one",
+      "start": 1.78,
+      "end": 2.04
+     },
+     {
+      "word": "to",
+      "start": 2.04,
+      "end": 2.17
+     },
+     {
+      "word": "one.",
+      "start": 2.17,
+      "end": 2.47
+     }
+    ]
+   ]
+  },
+  {
+   "start": 3.94,
+   "end": 6.1499999999999995,
+   "lines": [
+    [
+     {
+      "word": "So",
+      "start": 3.94,
+      "end": 4.26
+     },
+     {
+      "word": "we",
+      "start": 4.26,
+      "end": 4.26
+     },
+     {
+      "word": "built",
+      "start": 4.26,
+      "end": 4.66
+     },
+     {
+      "word": "what",
+      "start": 4.66,
+      "end": 4.86
+     }
+    ],
+    [
+     {
+      "word": "you",
+      "start": 4.86,
+      "end": 5.13
+     },
+     {
+      "word": "asked",
+      "start": 5.13,
+      "end": 5.29
+     },
+     {
+      "word": "for.",
+      "start": 5.29,
+      "end": 5.55
+     }
+    ]
+   ]
+  },
+  {
+   "start": 7.01,
+   "end": 9.629999999999999,
+   "lines": [
+    [
+     {
+      "word": "A",
+      "start": 7.01,
+      "end": 7.13
+     },
+     {
+      "word": "pond,",
+      "start": 7.13,
+      "end": 7.65
+     },
+     {
+      "word": "by",
+      "start": 7.65,
+      "end": 7.81
+     },
+     {
+      "word": "the",
+      "start": 7.81,
+      "end": 7.93
+     }
+    ],
+    [
+     {
+      "word": "house",
+      "start": 7.93,
+      "end": 8.26
+     },
+     {
+      "word": "in",
+      "start": 8.26,
+      "end": 8.52
+     },
+     {
+      "word": "the",
+      "start": 8.52,
+      "end": 8.8
+     },
+     {
+      "word": "woods.",
+      "start": 8.8,
+      "end": 9.03
+     }
+    ]
+   ]
+  },
+  {
+   "start": 10.01,
+   "end": 11.89,
+   "lines": [
+    [
+     {
+      "word": "And",
+      "start": 10.01,
+      "end": 10.26
+     },
+     {
+      "word": "the",
+      "start": 10.26,
+      "end": 10.29
+     },
+     {
+      "word": "island",
+      "start": 10.29,
+      "end": 10.82
+     }
+    ],
+    [
+     {
+      "word": "has",
+      "start": 10.82,
+      "end": 10.94
+     },
+     {
+      "word": "jobs",
+      "start": 10.94,
+      "end": 11.34
+     },
+     {
+      "word": "now.",
+      "start": 11.34,
+      "end": 11.67
+     }
+    ]
+   ]
+  },
+  {
+   "start": 11.89,
+   "end": 12.64,
+   "lines": [
+    [
+     {
+      "word": "A",
+      "start": 11.89,
+      "end": 12.01
+     },
+     {
+      "word": "priest.",
+      "start": 12.01,
+      "end": 12.47
+     }
+    ]
+   ]
+  },
+  {
+   "start": 12.64,
+   "end": 13.39,
+   "lines": [
+    [
+     {
+      "word": "A",
+      "start": 12.64,
+      "end": 12.95
+     },
+     {
+      "word": "teacher.",
+      "start": 12.95,
+      "end": 13.3
+     }
+    ]
+   ]
+  },
+  {
+   "start": 13.39,
+   "end": 14.27,
+   "lines": [
+    [
+     {
+      "word": "A",
+      "start": 13.39,
+      "end": 13.58
+     },
+     {
+      "word": "fisher.",
+      "start": 13.58,
+      "end": 14
+     }
+    ]
+   ]
+  },
+  {
+   "start": 14.27,
+   "end": 15.49,
+   "lines": [
+    [
+     {
+      "word": "Thirty-eight",
+      "start": 14.27,
+      "end": 14.92
+     },
+     {
+      "word": "of",
+      "start": 14.92,
+      "end": 14.97
+     },
+     {
+      "word": "you.",
+      "start": 14.97,
+      "end": 15.22
+     }
+    ]
+   ]
+  },
+  {
+   "start": 15.49,
+   "end": 17.24,
+   "lines": [
+    [
+     {
+      "word": "The",
+      "start": 15.49,
+      "end": 15.59
+     },
+     {
+      "word": "plateau",
+      "start": 15.59,
+      "end": 16.12
+     },
+     {
+      "word": "was",
+      "start": 16.12,
+      "end": 16.42
+     },
+     {
+      "word": "full…",
+      "start": 16.42,
+      "end": 16.73
+     },
+     {
+      "word": "so",
+      "start": 17.05,
+      "end": 17.24
+     }
+    ]
+   ]
+  },
+  {
+   "start": 17.24,
+   "end": 19.150000000000002,
+   "lines": [
+    [
+     {
+      "word": "the",
+      "start": 17.24,
+      "end": 17.38
+     },
+     {
+      "word": "woods",
+      "start": 17.38,
+      "end": 17.84
+     },
+     {
+      "word": "are",
+      "start": 17.84,
+      "end": 17.98
+     }
+    ],
+    [
+     {
+      "word": "filling",
+      "start": 17.98,
+      "end": 18.42
+     },
+     {
+      "word": "up.",
+      "start": 18.42,
+      "end": 18.55
+     }
+    ]
+   ]
+  },
+  {
+   "start": 19.64,
+   "end": 20.9,
+   "lines": [
+    [
+     {
+      "word": "Boat",
+      "start": 19.64,
+      "end": 19.93
+     },
+     {
+      "word": "or",
+      "start": 19.93,
+      "end": 20.14
+     },
+     {
+      "word": "church?",
+      "start": 20.14,
+      "end": 20.68
+     }
+    ]
+   ]
+  },
+  {
+   "start": 20.9,
+   "end": 22.48,
+   "lines": [
+    [
+     {
+      "word": "You",
+      "start": 20.9,
+      "end": 21.05
+     },
+     {
+      "word": "break",
+      "start": 21.05,
+      "end": 21.43
+     },
+     {
+      "word": "the",
+      "start": 21.43,
+      "end": 21.71
+     },
+     {
+      "word": "tie.",
+      "start": 21.71,
+      "end": 21.88
+     }
+    ]
+   ]
+  },
+  {
+   "start": 23.01,
+   "end": 25.200000000000003,
+   "lines": [
+    [
+     {
+      "word": "And",
+      "start": 23.01,
+      "end": 23.23
+     },
+     {
+      "word": "the",
+      "start": 23.23,
+      "end": 23.43
+     },
+     {
+      "word": "ridge…",
+      "start": 23.43,
+      "end": 23.71
+     }
+    ],
+    [
+     {
+      "word": "is",
+      "start": 23.71,
+      "end": 23.92
+     },
+     {
+      "word": "still",
+      "start": 23.92,
+      "end": 24.22
+     },
+     {
+      "word": "awake.",
+      "start": 24.22,
+      "end": 24.6
+     }
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "start": 0,
+   "end": 3.8,
+   "text": "CHURCH",
+   "sub": "1 VOTE",
+   "anchor": "church",
+   "side": "right"
+  },
+  {
+   "start": 0.15,
+   "end": 3.8,
+   "text": "BOAT",
+   "sub": "1 VOTE",
+   "anchor": "boat",
+   "side": "right"
+  },
+  {
+   "start": 7.4,
+   "end": 9.8,
+   "text": "POND",
+   "sub": "REQUESTED · BY THE WOODS",
+   "anchor": "pond",
+   "side": "left"
+  },
+  {
+   "start": 17.6,
+   "end": 19.3,
+   "text": "{homes} HOMES",
+   "sub": "{homesSub}",
+   "anchor": "district",
+   "side": "left"
+  },
+  {
+   "start": 19.8,
+   "end": 22.8,
+   "text": "PRIEST",
+   "sub": "CHURCH · PLANNED",
+   "anchor": "church",
+   "side": "right"
+  },
+  {
+   "start": 20.1,
+   "end": 22.8,
+   "text": "FISHER",
+   "sub": "BOAT · PLANNED",
+   "anchor": "boat",
+   "side": "right"
+  },
+  {
+   "start": 20.4,
+   "end": 22.8,
+   "text": "UNDER THE LIGHTHOUSE",
+   "sub": "REQUESTED",
+   "anchor": "lighthouse",
+   "side": "right"
+  }
+ ],
+ "hud": {
+  "start": 14.6,
+  "end": 19.3
+ },
+ "endCard": {
+  "start": 24.5,
+  "end": 27.2,
+  "title": "THE LAST ISLAND",
+  "counter": "{population} / 100,000 CITIZENS",
+  "tagline": "EP.04 — THE TIE BREAKS.",
+  "vote": {
+   "question": "TIE-BREAK · ONE WORD · 24 H",
+   "options": [
+    "BOAT",
+    "CHURCH"
+   ]
+  },
+  "footer": "New here? Comment JOIN + your job."
+ },
+ "board": {
+  "start": 10,
+  "end": 14.1,
+  "title": "ISLAND JOBS",
+  "rows": [
+   {
+    "left": "PRIEST",
+    "right": "TAKEN",
+    "on": true
+   },
+   {
+    "left": "TEACHER",
+    "right": "TAKEN",
+    "on": true
+   },
+   {
+    "left": "FISHER",
+    "right": "TAKEN",
+    "on": true
+   },
+   {
+    "left": "LIGHTHOUSE KEEPER",
+    "right": "OPEN"
+   },
+   {
+    "left": "DOCTOR",
+    "right": "OPEN"
+   }
+  ],
+  "footer": "COMMENT YOUR JOB"
+ },
+ "audio": "mix.wav"
+}
