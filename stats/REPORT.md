@@ -1,3 +1,6 @@
+## 2026-12-26 11:40 UTC: hourly
+- No new viewer comments. Followers 63. Game moved to GitHub Pages (Netlify paused); moving next to a free Vercel address (owner request).
+
 ## 2026-12-26 10:40 UTC: hourly
 - No new viewer comments (quiet morning, Boxing Day). Followers 63.
 
