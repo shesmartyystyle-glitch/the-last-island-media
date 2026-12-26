@@ -44,3 +44,5 @@
 - 2026-12-25 · dark_wolfy36 (healer, she/her, corrected on 25 Dec): «Mores towers!!!», «And small ones too», «I need more tower». francesco_analfino (keeper): «build that tower on top of the lighthouse».
 - 2026-12-25 · _jackmeds_ asks to look at the green light; dark_wolfy36: «sure. Its probably my LED lights tho» (role-play continues on NIGHT 2).
 - 2026-12-25 · dark_wolfy36 answers NIGHT 2's question (what's up the ladder): «my observation room. To watch over other towers. With LED lights. And lots of bones on the ceiling. Don't ask where they're from» (17892854274485453). → Candidate for the tower's top floor.
+- 2026-12-26 · _zachhallam_ (keeper): next thing at the lighthouse top: «Maybe the next creature caught on the island 👀» (18141566386658787). Story idea: something the storm washed up, caught by the keepers.
+- 2026-12-26 · thechillywon (gunsmith) ↔ dark_wolfy36 role-play: offers «Brimstone Powder, and a weapon that speaks Fire into the Long Night» to ward off evil; healer: «no. Just more towers». Third citizen joining the role-play.

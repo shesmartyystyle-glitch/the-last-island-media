@@ -1,3 +1,8 @@
+## 2026-12-26 07:40 UTC: hourly (first run of the Rome day)
+- Overnight: 5 new comments. Replied to _zachhallam_ (addressed to us): next at the lighthouse top «the next creature caught on the island». Read only: his praise, banter, thechillywon ↔ dark_wolfy36 role-play (third citizen joins).
+- Followers 63. NIGHT 2: 9 likes, 10 comments. Air fryer: 15 likes, 16 comments.
+- Daily draft written: Reels rest day (rhythm), one story about the observation room; EP.05 plan.
+
 ## 2026-12-25 22:40 UTC (23:40 Rome): hourly + daily game visits
 - No new viewer comments. Followers 63. NIGHT 2: 8 likes, 8 comments.
 - Game visits, last 24 h: ~6 Instagram phones (owner excluded) and ~6 other browsers, vs 9 and 8 the day before. Fewer visitors, but the British iPhone made 33 requests (long walk). No Facebook visits.
