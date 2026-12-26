@@ -1,6 +1,11 @@
 ## 2026-12-26 11:40 UTC: hourly
 - No new viewer comments. Followers 63. Game moved to GitHub Pages (Netlify paused); moving next to a free Vercel address (owner request).
 
+## 2026-12-26 12:40 UTC (hourly)
+- No new comments on any of the 10 posts; nothing answered. Followers 63. NIGHT 1: 17 likes, 39 comments.
+- Public game moved to https://thelastislandtv.github.io/ (live check ok); the bio link can point there.
+- Tip: Reels rest day — today's story (observation room) keeps the island visible without a new Reel.
+
 ## 2026-12-26 10:40 UTC: hourly
 - No new viewer comments (quiet morning, Boxing Day). Followers 63.
 
