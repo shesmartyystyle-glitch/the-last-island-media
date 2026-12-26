@@ -1,6 +1,10 @@
 ## 2026-12-26 11:40 UTC: hourly
 - No new viewer comments. Followers 63. Game moved to GitHub Pages (Netlify paused); moving next to a free Vercel address (owner request).
 
+## 2026-12-26 16:40 UTC (every 3 h now)
+- No new comments; nothing answered. Followers 63. NIGHT 1: 17 likes, 39 comments.
+- Tip: the HOW TO PLAY post promised a new episode every 2 days — the next one is due 27 Dec (EP.05 can answer NIGHT 2's green light).
+
 ## 2026-12-26 13:40 UTC (hourly)
 - No new comments on any of the 10 posts; nothing answered. Followers 63. NIGHT 1: 17 likes, 39 comments.
 - Tip: a quiet afternoon — a 1–3 frame story from the game keeps the account alive on a Reels rest day.
